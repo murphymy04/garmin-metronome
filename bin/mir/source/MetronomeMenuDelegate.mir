@@ -1,0 +1,862 @@
+[ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Lang,1,14,18]; ]
+import Toybox.Lang;
+[ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [System,2,14,20]; ]
+import Toybox.System;
+[ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [WatchUi,3,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc"; @line = 5; @symbol_classdef = [MetronomeSettingsMenuDelegate,5,6,35]; @symbol_extends<0> = [WatchUi,5,44,51]; @symbol_extends<1> = [Menu2InputDelegate,5,52,70]; ]
+class MetronomeSettingsMenuDelegate extends WatchUi.Menu2InputDelegate {
+    [ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc"; @line = 5; ]
+    <init> {
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 7 10 ]
+        symbol [ MetronomeAppCommon %tmp.4 7 23 41 ];
+        %tmp.4 = getv ? :MetronomeAppCommon;
+        %tmp.1 = newc %tmp.4 ();
+        putv self :common %tmp.1;
+    }
+    [ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc"; @line = 5; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc"; @line = 7; @position = 10; @symbol_constdef = [common,7,10,16]; ]
+    const common;
+    [ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc"; @line = 8; @position = 8; @symbol_vardef = [app,8,8,11]; ]
+    var app;
+    [ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc"; @line = 10; @symbol_functiondef = [initialize,10,13,23]; ]
+    function initialize() as Void {
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_10_26_13_4_start:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 11 8 ]
+        symbol [ Menu2InputDelegate %tmp.2 11 8 26 ];
+        %tmp.2 = getv ? :Menu2InputDelegate;
+        symbol [ initialize %tmp.3 11 27 37 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 12 8 ]
+        %tmp.4 = self;
+        symbol [ getApp %tmp.5 12 14 20 ];
+        %tmp.5 = getv function %tmp.4 :getApp;
+        %tmp.6 = invoke %tmp.4 %tmp.5();
+        symbol [ app ? 12 8 11 ];
+        putv self :app %tmp.6;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_10_26_13_4_stop:
+    }
+    [ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc"; @line = 15; @symbol_functiondef = [onSelect,15,13,21]; @symbol_param<0> = [item,15,22,26]; @symbol_param<0>_type<0> = [WatchUi,15,30,37]; @symbol_param<0>_type<1> = [MenuItem,15,38,46]; ]
+    function onSelect(item as WatchUi.MenuItem) as Void {
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_15_56_92_4_start:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 16 8 ]
+        [ "C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_15_56_92_4_start" "C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_15_56_92_4_stop" ]
+        %itemId.1 = local;
+        symbol [ itemId %itemId.1 16 12 18 ];
+        %tmp.1 = lgetv %item;
+        symbol [ item %tmp.1 16 21 25 ];
+        symbol [ getId %tmp.2 16 26 31 ];
+        %tmp.2 = getv function %tmp.1 :getId;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %itemId.1 %tmp.3;
+        symbol [ itemId %itemId.1 16 12 18 ];
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 17 8 ]
+        [ "C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_15_56_92_4_start" "C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_15_56_92_4_stop" ]
+        %ctrl.2 = local;
+        symbol [ ctrl %ctrl.2 17 12 16 ];
+        symbol [ app %tmp.5 17 19 22 ];
+        %tmp.5 = getv ? :app;
+        symbol [ getController %tmp.6 17 23 36 ];
+        %tmp.6 = getv function %tmp.5 :getController;
+        %tmp.7 = invoke %tmp.5 %tmp.6();
+        lputv %ctrl.2 %tmp.7;
+        symbol [ ctrl %ctrl.2 17 12 16 ];
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 18 8 ]
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_18_8_91_8_if_stmt:
+        %tmp.8 = lgetv %itemId.1;
+        symbol [ itemId %tmp.8 18 12 18 ];
+        %tmp.10 = const :one;
+        symbol [ one %tmp.10 18 23 26 const ];
+        %tmp.11 = eq %tmp.8 %tmp.10;
+        bf %tmp.11 @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_18_8_91_8_if_false;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_18_8_91_8_if_true:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_18_28_25_8_start:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 19 12 ]
+        [ "C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_18_28_25_8_start" "C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_18_28_25_8_stop" ]
+        %menu.3 = local;
+        symbol [ menu %menu.3 19 16 20 ];
+        symbol [ WatchUi %tmp.14 19 27 34 ];
+        %tmp.14 = getm $.Toybox.WatchUi;
+        symbol [ Menu2 %tmp.15 19 35 40 ];
+        %tmp.15 = getv function ? %tmp.14 :Menu2;
+        %tmp.16 = null;
+        %tmp.12 = newc %tmp.15 (%tmp.16);
+        lputv %menu.3 %tmp.12;
+        symbol [ menu %menu.3 19 16 20 ];
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 20 12 ]
+        %tmp.17 = lgetv %menu.3;
+        symbol [ menu %tmp.17 20 12 16 ];
+        symbol [ setTitle %tmp.18 20 17 25 ];
+        %tmp.18 = getv function %tmp.17 :setTitle;
+        symbol [ common %tmp.20 20 26 32 ];
+        %tmp.20 = getv ? :common;
+        symbol [ beatsPerBar %tmp.21 20 33 44 ];
+        %tmp.21 = getv %tmp.20 :beatsPerBar;
+        invoke %tmp.17 %tmp.18(%tmp.21);
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 21 12 ]
+        for @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_21_12_23_12_for_test @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_21_12_23_12_for_incr @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_21_12_23_12_for_end;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_21_12_23_12_for_init:
+        [ "C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_21_12_23_12_for_begin" "C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_21_12_23_12_for_end" ]
+        %i.4 = local;
+        symbol [ i %i.4 21 21 22 ];
+        %tmp.22 = 1;
+        lputv %i.4 %tmp.22;
+        symbol [ i %i.4 21 21 22 ];
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_21_12_23_12_for_test:
+        %tmp.23 = lgetv %i.4;
+        symbol [ i %tmp.23 21 26 27 ];
+        %tmp.24 = 16;
+        %tmp.25 = lte %tmp.23 %tmp.24;
+        bf %tmp.25 @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_21_12_23_12_for_end;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_21_12_23_12_for_begin:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_21_38_23_12_start:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 22 16 ]
+        %tmp.26 = lgetv %menu.3;
+        symbol [ menu %tmp.26 22 16 20 ];
+        symbol [ addItem %tmp.27 22 21 28 ];
+        %tmp.27 = getv function %tmp.26 :addItem;
+        symbol [ WatchUi %tmp.30 22 33 40 ];
+        %tmp.30 = getm $.Toybox.WatchUi;
+        symbol [ MenuItem %tmp.31 22 41 49 ];
+        %tmp.31 = getv function ? %tmp.30 :MenuItem;
+        %tmp.32 = lgetv %i.4;
+        symbol [ i %tmp.32 22 50 51 ];
+        symbol [ toString %tmp.33 22 52 60 ];
+        %tmp.33 = getv function %tmp.32 :toString;
+        %tmp.34 = invoke %tmp.32 %tmp.33();
+        %tmp.35 = null;
+        %tmp.37 = const :beatsPerBar;
+        symbol [ beatsPerBar %tmp.37 22 71 82 const ];
+        %tmp.38 = null;
+        %tmp.28 = newc %tmp.31 (%tmp.34, %tmp.35, %tmp.37, %tmp.38);
+        invoke %tmp.26 %tmp.27(%tmp.28);
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_21_38_23_12_stop:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_21_12_23_12_for_incr:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 21 ]
+        %tmp.41 = lgetv %i.4;
+        symbol [ i %tmp.41 21 33 34 ];
+        %tmp.42 = add %tmp.41 1;
+        lputv %i.4 %tmp.42;
+        symbol [ i %i.4 21 33 34 ];
+        goto @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_21_12_23_12_for_test;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_21_12_23_12_for_end:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 24 12 ]
+        symbol [ WatchUi %tmp.43 24 12 19 ];
+        %tmp.43 = getm $.Toybox.WatchUi;
+        symbol [ pushView %tmp.44 24 20 28 ];
+        %tmp.44 = getv function %tmp.43 :pushView;
+        %tmp.45 = lgetv %menu.3;
+        symbol [ menu %tmp.45 24 29 33 ];
+        symbol [ MetronomeSettingsMenuDelegate %tmp.49 24 39 68 ];
+        %tmp.49 = getv ? :MetronomeSettingsMenuDelegate;
+        %tmp.46 = newc %tmp.49 ();
+        symbol [ WatchUi %tmp.50 24 72 79 ];
+        %tmp.50 = getm $.Toybox.WatchUi;
+        symbol [ SLIDE_LEFT %tmp.51 24 80 90 ];
+        %tmp.51 = getv %tmp.50 :SLIDE_LEFT;
+        invoke %tmp.43 %tmp.44(%tmp.45, %tmp.46, %tmp.51);
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_18_28_25_8_stop:
+        goto @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_18_8_91_8_if_end;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_18_8_91_8_if_false:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 26 13 ]
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_26_13_91_8_if_stmt:
+        %tmp.52 = lgetv %itemId.1;
+        symbol [ itemId %tmp.52 26 17 23 ];
+        %tmp.54 = const :two;
+        symbol [ two %tmp.54 26 28 31 const ];
+        %tmp.55 = eq %tmp.52 %tmp.54;
+        bf %tmp.55 @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_26_13_91_8_if_false;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_26_13_91_8_if_true:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_26_33_32_8_start:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 27 12 ]
+        [ "C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_26_33_32_8_start" "C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_26_33_32_8_stop" ]
+        %menu.5 = local;
+        symbol [ menu %menu.5 27 16 20 ];
+        symbol [ WatchUi %tmp.58 27 27 34 ];
+        %tmp.58 = getm $.Toybox.WatchUi;
+        symbol [ Menu2 %tmp.59 27 35 40 ];
+        %tmp.59 = getv function ? %tmp.58 :Menu2;
+        %tmp.60 = null;
+        %tmp.56 = newc %tmp.59 (%tmp.60);
+        lputv %menu.5 %tmp.56;
+        symbol [ menu %menu.5 27 16 20 ];
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 28 12 ]
+        %tmp.61 = lgetv %menu.5;
+        symbol [ menu %tmp.61 28 12 16 ];
+        symbol [ setTitle %tmp.62 28 17 25 ];
+        %tmp.62 = getv function %tmp.61 :setTitle;
+        symbol [ common %tmp.64 28 26 32 ];
+        %tmp.64 = getv ? :common;
+        symbol [ bpmAdd %tmp.65 28 33 39 ];
+        %tmp.65 = getv %tmp.64 :bpmAdd;
+        invoke %tmp.61 %tmp.62(%tmp.65);
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 29 12 ]
+        %tmp.66 = lgetv %menu.5;
+        symbol [ menu %tmp.66 29 12 16 ];
+        symbol [ addItem %tmp.67 29 17 24 ];
+        %tmp.67 = getv function %tmp.66 :addItem;
+        symbol [ WatchUi %tmp.70 29 29 36 ];
+        %tmp.70 = getm $.Toybox.WatchUi;
+        symbol [ MenuItem %tmp.71 29 37 45 ];
+        %tmp.71 = getv function ? %tmp.70 :MenuItem;
+        %tmp.72 = "1 bpm";
+        %tmp.73 = null;
+        %tmp.75 = const :bpmOne;
+        symbol [ bpmOne %tmp.75 29 62 68 const ];
+        %tmp.76 = null;
+        %tmp.68 = newc %tmp.71 (%tmp.72, %tmp.73, %tmp.75, %tmp.76);
+        invoke %tmp.66 %tmp.67(%tmp.68);
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 30 12 ]
+        %tmp.77 = lgetv %menu.5;
+        symbol [ menu %tmp.77 30 12 16 ];
+        symbol [ addItem %tmp.78 30 17 24 ];
+        %tmp.78 = getv function %tmp.77 :addItem;
+        symbol [ WatchUi %tmp.81 30 29 36 ];
+        %tmp.81 = getm $.Toybox.WatchUi;
+        symbol [ MenuItem %tmp.82 30 37 45 ];
+        %tmp.82 = getv function ? %tmp.81 :MenuItem;
+        %tmp.83 = "5 bpm";
+        %tmp.84 = null;
+        %tmp.86 = const :bpmTwo;
+        symbol [ bpmTwo %tmp.86 30 62 68 const ];
+        %tmp.87 = null;
+        %tmp.79 = newc %tmp.82 (%tmp.83, %tmp.84, %tmp.86, %tmp.87);
+        invoke %tmp.77 %tmp.78(%tmp.79);
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 31 12 ]
+        symbol [ WatchUi %tmp.88 31 12 19 ];
+        %tmp.88 = getm $.Toybox.WatchUi;
+        symbol [ pushView %tmp.89 31 20 28 ];
+        %tmp.89 = getv function %tmp.88 :pushView;
+        %tmp.90 = lgetv %menu.5;
+        symbol [ menu %tmp.90 31 29 33 ];
+        symbol [ MetronomeSettingsMenuDelegate %tmp.94 31 39 68 ];
+        %tmp.94 = getv ? :MetronomeSettingsMenuDelegate;
+        %tmp.91 = newc %tmp.94 ();
+        symbol [ WatchUi %tmp.95 31 72 79 ];
+        %tmp.95 = getm $.Toybox.WatchUi;
+        symbol [ SLIDE_LEFT %tmp.96 31 80 90 ];
+        %tmp.96 = getv %tmp.95 :SLIDE_LEFT;
+        invoke %tmp.88 %tmp.89(%tmp.90, %tmp.91, %tmp.96);
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_26_33_32_8_stop:
+        goto @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_26_13_91_8_if_end;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_26_13_91_8_if_false:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 33 13 ]
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_33_13_91_8_if_stmt:
+        %tmp.97 = lgetv %itemId.1;
+        symbol [ itemId %tmp.97 33 17 23 ];
+        %tmp.99 = const :three;
+        symbol [ three %tmp.99 33 28 33 const ];
+        %tmp.100 = eq %tmp.97 %tmp.99;
+        bf %tmp.100 @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_33_13_91_8_if_false;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_33_13_91_8_if_true:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_33_35_40_8_start:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 34 12 ]
+        [ "C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_33_35_40_8_start" "C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_33_35_40_8_stop" ]
+        %menu.6 = local;
+        symbol [ menu %menu.6 34 16 20 ];
+        symbol [ WatchUi %tmp.103 34 27 34 ];
+        %tmp.103 = getm $.Toybox.WatchUi;
+        symbol [ Menu2 %tmp.104 34 35 40 ];
+        %tmp.104 = getv function ? %tmp.103 :Menu2;
+        %tmp.105 = null;
+        %tmp.101 = newc %tmp.104 (%tmp.105);
+        lputv %menu.6 %tmp.101;
+        symbol [ menu %menu.6 34 16 20 ];
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 35 12 ]
+        %tmp.106 = lgetv %menu.6;
+        symbol [ menu %tmp.106 35 12 16 ];
+        symbol [ setTitle %tmp.107 35 17 25 ];
+        %tmp.107 = getv function %tmp.106 :setTitle;
+        symbol [ common %tmp.109 35 26 32 ];
+        %tmp.109 = getv ? :common;
+        symbol [ pulseLength %tmp.110 35 33 44 ];
+        %tmp.110 = getv %tmp.109 :pulseLength;
+        invoke %tmp.106 %tmp.107(%tmp.110);
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 36 12 ]
+        %tmp.111 = lgetv %menu.6;
+        symbol [ menu %tmp.111 36 12 16 ];
+        symbol [ addItem %tmp.112 36 17 24 ];
+        %tmp.112 = getv function %tmp.111 :addItem;
+        symbol [ WatchUi %tmp.115 36 29 36 ];
+        %tmp.115 = getm $.Toybox.WatchUi;
+        symbol [ MenuItem %tmp.116 36 37 45 ];
+        %tmp.116 = getv function ? %tmp.115 :MenuItem;
+        %tmp.117 = "50 ms";
+        %tmp.118 = null;
+        %tmp.120 = const :pulseOne;
+        symbol [ pulseOne %tmp.120 36 62 70 const ];
+        %tmp.121 = null;
+        %tmp.113 = newc %tmp.116 (%tmp.117, %tmp.118, %tmp.120, %tmp.121);
+        invoke %tmp.111 %tmp.112(%tmp.113);
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 37 12 ]
+        %tmp.122 = lgetv %menu.6;
+        symbol [ menu %tmp.122 37 12 16 ];
+        symbol [ addItem %tmp.123 37 17 24 ];
+        %tmp.123 = getv function %tmp.122 :addItem;
+        symbol [ WatchUi %tmp.126 37 29 36 ];
+        %tmp.126 = getm $.Toybox.WatchUi;
+        symbol [ MenuItem %tmp.127 37 37 45 ];
+        %tmp.127 = getv function ? %tmp.126 :MenuItem;
+        %tmp.128 = "80 ms";
+        %tmp.129 = null;
+        %tmp.131 = const :pulseTwo;
+        symbol [ pulseTwo %tmp.131 37 62 70 const ];
+        %tmp.132 = null;
+        %tmp.124 = newc %tmp.127 (%tmp.128, %tmp.129, %tmp.131, %tmp.132);
+        invoke %tmp.122 %tmp.123(%tmp.124);
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 38 12 ]
+        %tmp.133 = lgetv %menu.6;
+        symbol [ menu %tmp.133 38 12 16 ];
+        symbol [ addItem %tmp.134 38 17 24 ];
+        %tmp.134 = getv function %tmp.133 :addItem;
+        symbol [ WatchUi %tmp.137 38 29 36 ];
+        %tmp.137 = getm $.Toybox.WatchUi;
+        symbol [ MenuItem %tmp.138 38 37 45 ];
+        %tmp.138 = getv function ? %tmp.137 :MenuItem;
+        %tmp.139 = "100 ms";
+        %tmp.140 = null;
+        %tmp.142 = const :pulseThree;
+        symbol [ pulseThree %tmp.142 38 63 73 const ];
+        %tmp.143 = null;
+        %tmp.135 = newc %tmp.138 (%tmp.139, %tmp.140, %tmp.142, %tmp.143);
+        invoke %tmp.133 %tmp.134(%tmp.135);
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 39 12 ]
+        symbol [ WatchUi %tmp.144 39 12 19 ];
+        %tmp.144 = getm $.Toybox.WatchUi;
+        symbol [ pushView %tmp.145 39 20 28 ];
+        %tmp.145 = getv function %tmp.144 :pushView;
+        %tmp.146 = lgetv %menu.6;
+        symbol [ menu %tmp.146 39 29 33 ];
+        symbol [ MetronomeSettingsMenuDelegate %tmp.150 39 39 68 ];
+        %tmp.150 = getv ? :MetronomeSettingsMenuDelegate;
+        %tmp.147 = newc %tmp.150 ();
+        symbol [ WatchUi %tmp.151 39 72 79 ];
+        %tmp.151 = getm $.Toybox.WatchUi;
+        symbol [ SLIDE_LEFT %tmp.152 39 80 90 ];
+        %tmp.152 = getv %tmp.151 :SLIDE_LEFT;
+        invoke %tmp.144 %tmp.145(%tmp.146, %tmp.147, %tmp.152);
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_33_35_40_8_stop:
+        goto @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_33_13_91_8_if_end;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_33_13_91_8_if_false:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 41 13 ]
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_41_13_91_8_if_stmt:
+        %tmp.153 = lgetv %itemId.1;
+        symbol [ itemId %tmp.153 41 17 23 ];
+        %tmp.155 = const :four;
+        symbol [ four %tmp.155 41 28 32 const ];
+        %tmp.156 = eq %tmp.153 %tmp.155;
+        bf %tmp.156 @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_41_13_91_8_if_false;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_41_13_91_8_if_true:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_41_34_48_8_start:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 42 12 ]
+        [ "C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_41_34_48_8_start" "C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_41_34_48_8_stop" ]
+        %menu.7 = local;
+        symbol [ menu %menu.7 42 16 20 ];
+        symbol [ WatchUi %tmp.159 42 27 34 ];
+        %tmp.159 = getm $.Toybox.WatchUi;
+        symbol [ Menu2 %tmp.160 42 35 40 ];
+        %tmp.160 = getv function ? %tmp.159 :Menu2;
+        %tmp.161 = null;
+        %tmp.157 = newc %tmp.160 (%tmp.161);
+        lputv %menu.7 %tmp.157;
+        symbol [ menu %menu.7 42 16 20 ];
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 43 12 ]
+        %tmp.162 = lgetv %menu.7;
+        symbol [ menu %tmp.162 43 12 16 ];
+        symbol [ setTitle %tmp.163 43 17 25 ];
+        %tmp.163 = getv function %tmp.162 :setTitle;
+        symbol [ common %tmp.165 43 26 32 ];
+        %tmp.165 = getv ? :common;
+        symbol [ vibeStrength %tmp.166 43 33 45 ];
+        %tmp.166 = getv %tmp.165 :vibeStrength;
+        invoke %tmp.162 %tmp.163(%tmp.166);
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 44 12 ]
+        %tmp.167 = lgetv %menu.7;
+        symbol [ menu %tmp.167 44 12 16 ];
+        symbol [ addItem %tmp.168 44 17 24 ];
+        %tmp.168 = getv function %tmp.167 :addItem;
+        symbol [ WatchUi %tmp.171 44 29 36 ];
+        %tmp.171 = getm $.Toybox.WatchUi;
+        symbol [ MenuItem %tmp.172 44 37 45 ];
+        %tmp.172 = getv function ? %tmp.171 :MenuItem;
+        %tmp.173 = "60%";
+        %tmp.174 = null;
+        %tmp.176 = const :vibeOne;
+        symbol [ vibeOne %tmp.176 44 60 67 const ];
+        %tmp.177 = null;
+        %tmp.169 = newc %tmp.172 (%tmp.173, %tmp.174, %tmp.176, %tmp.177);
+        invoke %tmp.167 %tmp.168(%tmp.169);
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 45 12 ]
+        %tmp.178 = lgetv %menu.7;
+        symbol [ menu %tmp.178 45 12 16 ];
+        symbol [ addItem %tmp.179 45 17 24 ];
+        %tmp.179 = getv function %tmp.178 :addItem;
+        symbol [ WatchUi %tmp.182 45 29 36 ];
+        %tmp.182 = getm $.Toybox.WatchUi;
+        symbol [ MenuItem %tmp.183 45 37 45 ];
+        %tmp.183 = getv function ? %tmp.182 :MenuItem;
+        %tmp.184 = "75%";
+        %tmp.185 = null;
+        %tmp.187 = const :vibeTwo;
+        symbol [ vibeTwo %tmp.187 45 60 67 const ];
+        %tmp.188 = null;
+        %tmp.180 = newc %tmp.183 (%tmp.184, %tmp.185, %tmp.187, %tmp.188);
+        invoke %tmp.178 %tmp.179(%tmp.180);
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 46 12 ]
+        %tmp.189 = lgetv %menu.7;
+        symbol [ menu %tmp.189 46 12 16 ];
+        symbol [ addItem %tmp.190 46 17 24 ];
+        %tmp.190 = getv function %tmp.189 :addItem;
+        symbol [ WatchUi %tmp.193 46 29 36 ];
+        %tmp.193 = getm $.Toybox.WatchUi;
+        symbol [ MenuItem %tmp.194 46 37 45 ];
+        %tmp.194 = getv function ? %tmp.193 :MenuItem;
+        %tmp.195 = "100%";
+        %tmp.196 = null;
+        %tmp.198 = const :vibeThree;
+        symbol [ vibeThree %tmp.198 46 61 70 const ];
+        %tmp.199 = null;
+        %tmp.191 = newc %tmp.194 (%tmp.195, %tmp.196, %tmp.198, %tmp.199);
+        invoke %tmp.189 %tmp.190(%tmp.191);
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 47 12 ]
+        symbol [ WatchUi %tmp.200 47 12 19 ];
+        %tmp.200 = getm $.Toybox.WatchUi;
+        symbol [ pushView %tmp.201 47 20 28 ];
+        %tmp.201 = getv function %tmp.200 :pushView;
+        %tmp.202 = lgetv %menu.7;
+        symbol [ menu %tmp.202 47 29 33 ];
+        symbol [ MetronomeSettingsMenuDelegate %tmp.206 47 39 68 ];
+        %tmp.206 = getv ? :MetronomeSettingsMenuDelegate;
+        %tmp.203 = newc %tmp.206 ();
+        symbol [ WatchUi %tmp.207 47 72 79 ];
+        %tmp.207 = getm $.Toybox.WatchUi;
+        symbol [ SLIDE_LEFT %tmp.208 47 80 90 ];
+        %tmp.208 = getv %tmp.207 :SLIDE_LEFT;
+        invoke %tmp.200 %tmp.201(%tmp.202, %tmp.203, %tmp.208);
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_41_34_48_8_stop:
+        goto @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_41_13_91_8_if_end;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_41_13_91_8_if_false:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 49 13 ]
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_49_13_91_8_if_stmt:
+        %tmp.209 = lgetv %itemId.1;
+        symbol [ itemId %tmp.209 49 17 23 ];
+        %tmp.211 = const :five;
+        symbol [ five %tmp.211 49 28 32 const ];
+        %tmp.212 = eq %tmp.209 %tmp.211;
+        bf %tmp.212 @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_49_13_91_8_if_else_false;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_49_13_91_8_if_true:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_49_34_52_8_start:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 50 12 ]
+        %tmp.213 = lgetv %ctrl.2;
+        symbol [ ctrl %tmp.213 50 12 16 ];
+        symbol [ resetSettings %tmp.214 50 17 30 ];
+        %tmp.214 = getv function %tmp.213 :resetSettings;
+        invoke %tmp.213 %tmp.214();
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 51 12 ]
+        symbol [ WatchUi %tmp.215 51 12 19 ];
+        %tmp.215 = getm $.Toybox.WatchUi;
+        symbol [ popView %tmp.216 51 20 27 ];
+        %tmp.216 = getv function %tmp.215 :popView;
+        symbol [ WatchUi %tmp.217 51 28 35 ];
+        %tmp.217 = getm $.Toybox.WatchUi;
+        symbol [ SLIDE_RIGHT %tmp.218 51 36 47 ];
+        %tmp.218 = getv %tmp.217 :SLIDE_RIGHT;
+        invoke %tmp.215 %tmp.216(%tmp.218);
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_49_34_52_8_stop:
+        goto @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_49_13_91_8_if_end;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_49_13_91_8_if_else_false:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_53_13_91_8_start:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 54 12 ]
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_54_12_80_12_if_stmt:
+        %tmp.219 = lgetv %itemId.1;
+        symbol [ itemId %tmp.219 54 16 22 ];
+        %tmp.221 = const :vibeOne;
+        symbol [ vibeOne %tmp.221 54 27 34 const ];
+        %tmp.222 = eq %tmp.219 %tmp.221;
+        bf %tmp.222 @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_54_12_80_12_if_false;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_54_12_80_12_if_true:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_54_36_56_12_start:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 55 16 ]
+        %tmp.223 = lgetv %ctrl.2;
+        symbol [ ctrl %tmp.223 55 16 20 ];
+        symbol [ saveVibeStrength %tmp.224 55 21 37 ];
+        %tmp.224 = getv function %tmp.223 :saveVibeStrength;
+        %tmp.225 = 60;
+        invoke %tmp.223 %tmp.224(%tmp.225);
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_54_36_56_12_stop:
+        goto @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_54_12_80_12_if_end;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_54_12_80_12_if_false:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 57 17 ]
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_57_17_80_12_if_stmt:
+        %tmp.226 = lgetv %itemId.1;
+        symbol [ itemId %tmp.226 57 21 27 ];
+        %tmp.228 = const :vibeTwo;
+        symbol [ vibeTwo %tmp.228 57 32 39 const ];
+        %tmp.229 = eq %tmp.226 %tmp.228;
+        bf %tmp.229 @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_57_17_80_12_if_false;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_57_17_80_12_if_true:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_57_41_59_12_start:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 58 16 ]
+        %tmp.230 = lgetv %ctrl.2;
+        symbol [ ctrl %tmp.230 58 16 20 ];
+        symbol [ saveVibeStrength %tmp.231 58 21 37 ];
+        %tmp.231 = getv function %tmp.230 :saveVibeStrength;
+        %tmp.232 = 75;
+        invoke %tmp.230 %tmp.231(%tmp.232);
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_57_41_59_12_stop:
+        goto @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_57_17_80_12_if_end;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_57_17_80_12_if_false:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 60 17 ]
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_60_17_80_12_if_stmt:
+        %tmp.233 = lgetv %itemId.1;
+        symbol [ itemId %tmp.233 60 21 27 ];
+        %tmp.235 = const :vibeThree;
+        symbol [ vibeThree %tmp.235 60 32 41 const ];
+        %tmp.236 = eq %tmp.233 %tmp.235;
+        bf %tmp.236 @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_60_17_80_12_if_false;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_60_17_80_12_if_true:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_60_43_62_12_start:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 61 16 ]
+        %tmp.237 = lgetv %ctrl.2;
+        symbol [ ctrl %tmp.237 61 16 20 ];
+        symbol [ saveVibeStrength %tmp.238 61 21 37 ];
+        %tmp.238 = getv function %tmp.237 :saveVibeStrength;
+        %tmp.239 = 100;
+        invoke %tmp.237 %tmp.238(%tmp.239);
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_60_43_62_12_stop:
+        goto @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_60_17_80_12_if_end;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_60_17_80_12_if_false:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 63 17 ]
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_63_17_80_12_if_stmt:
+        %tmp.240 = lgetv %itemId.1;
+        symbol [ itemId %tmp.240 63 21 27 ];
+        %tmp.242 = const :pulseOne;
+        symbol [ pulseOne %tmp.242 63 32 40 const ];
+        %tmp.243 = eq %tmp.240 %tmp.242;
+        bf %tmp.243 @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_63_17_80_12_if_false;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_63_17_80_12_if_true:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_63_42_65_12_start:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 64 16 ]
+        %tmp.244 = lgetv %ctrl.2;
+        symbol [ ctrl %tmp.244 64 16 20 ];
+        symbol [ savePulseLength %tmp.245 64 21 36 ];
+        %tmp.245 = getv function %tmp.244 :savePulseLength;
+        %tmp.246 = 50;
+        invoke %tmp.244 %tmp.245(%tmp.246);
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_63_42_65_12_stop:
+        goto @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_63_17_80_12_if_end;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_63_17_80_12_if_false:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 66 17 ]
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_66_17_80_12_if_stmt:
+        %tmp.247 = lgetv %itemId.1;
+        symbol [ itemId %tmp.247 66 21 27 ];
+        %tmp.249 = const :pulseTwo;
+        symbol [ pulseTwo %tmp.249 66 32 40 const ];
+        %tmp.250 = eq %tmp.247 %tmp.249;
+        bf %tmp.250 @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_66_17_80_12_if_false;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_66_17_80_12_if_true:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_66_42_68_12_start:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 67 16 ]
+        %tmp.251 = lgetv %ctrl.2;
+        symbol [ ctrl %tmp.251 67 16 20 ];
+        symbol [ savePulseLength %tmp.252 67 21 36 ];
+        %tmp.252 = getv function %tmp.251 :savePulseLength;
+        %tmp.253 = 80;
+        invoke %tmp.251 %tmp.252(%tmp.253);
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_66_42_68_12_stop:
+        goto @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_66_17_80_12_if_end;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_66_17_80_12_if_false:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 69 17 ]
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_69_17_80_12_if_stmt:
+        %tmp.254 = lgetv %itemId.1;
+        symbol [ itemId %tmp.254 69 21 27 ];
+        %tmp.256 = const :pulseThree;
+        symbol [ pulseThree %tmp.256 69 32 42 const ];
+        %tmp.257 = eq %tmp.254 %tmp.256;
+        bf %tmp.257 @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_69_17_80_12_if_false;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_69_17_80_12_if_true:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_69_44_71_12_start:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 70 16 ]
+        %tmp.258 = lgetv %ctrl.2;
+        symbol [ ctrl %tmp.258 70 16 20 ];
+        symbol [ savePulseLength %tmp.259 70 21 36 ];
+        %tmp.259 = getv function %tmp.258 :savePulseLength;
+        %tmp.260 = 100;
+        invoke %tmp.258 %tmp.259(%tmp.260);
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_69_44_71_12_stop:
+        goto @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_69_17_80_12_if_end;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_69_17_80_12_if_false:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 72 17 ]
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_72_17_80_12_if_stmt:
+        %tmp.261 = lgetv %itemId.1;
+        symbol [ itemId %tmp.261 72 21 27 ];
+        %tmp.263 = const :bpmOne;
+        symbol [ bpmOne %tmp.263 72 32 38 const ];
+        %tmp.264 = eq %tmp.261 %tmp.263;
+        bf %tmp.264 @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_72_17_80_12_if_false;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_72_17_80_12_if_true:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_72_40_74_12_start:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 73 16 ]
+        %tmp.265 = lgetv %ctrl.2;
+        symbol [ ctrl %tmp.265 73 16 20 ];
+        symbol [ saveBpmAdd %tmp.266 73 21 31 ];
+        %tmp.266 = getv function %tmp.265 :saveBpmAdd;
+        %tmp.267 = 1;
+        invoke %tmp.265 %tmp.266(%tmp.267);
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_72_40_74_12_stop:
+        goto @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_72_17_80_12_if_end;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_72_17_80_12_if_false:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 75 17 ]
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_75_17_80_12_if_stmt:
+        %tmp.268 = lgetv %itemId.1;
+        symbol [ itemId %tmp.268 75 21 27 ];
+        %tmp.270 = const :bpmTwo;
+        symbol [ bpmTwo %tmp.270 75 32 38 const ];
+        %tmp.271 = eq %tmp.268 %tmp.270;
+        bf %tmp.271 @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_75_17_80_12_if_false;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_75_17_80_12_if_true:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_75_40_77_12_start:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 76 16 ]
+        %tmp.272 = lgetv %ctrl.2;
+        symbol [ ctrl %tmp.272 76 16 20 ];
+        symbol [ saveBpmAdd %tmp.273 76 21 31 ];
+        %tmp.273 = getv function %tmp.272 :saveBpmAdd;
+        %tmp.274 = 5;
+        invoke %tmp.272 %tmp.273(%tmp.274);
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_75_40_77_12_stop:
+        goto @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_75_17_80_12_if_end;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_75_17_80_12_if_false:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 78 17 ]
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_78_17_80_12_if_stmt:
+        %tmp.275 = lgetv %itemId.1;
+        symbol [ itemId %tmp.275 78 21 27 ];
+        %tmp.277 = const :beatsPerBar;
+        symbol [ beatsPerBar %tmp.277 78 32 43 const ];
+        %tmp.278 = eq %tmp.275 %tmp.277;
+        bf %tmp.278 @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_78_17_80_12_if_end;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_78_17_80_12_if_true:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_78_45_80_12_start:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 79 16 ]
+        %tmp.279 = lgetv %ctrl.2;
+        symbol [ ctrl %tmp.279 79 16 20 ];
+        symbol [ saveBeatsPerBar %tmp.280 79 21 36 ];
+        %tmp.280 = getv function %tmp.279 :saveBeatsPerBar;
+        %tmp.281 = lgetv %item;
+        symbol [ item %tmp.281 79 37 41 ];
+        symbol [ getLabel %tmp.282 79 42 50 ];
+        %tmp.282 = getv function %tmp.281 :getLabel;
+        %tmp.283 = invoke %tmp.281 %tmp.282();
+        symbol [ toNumber %tmp.284 79 53 61 ];
+        %tmp.284 = getv function %tmp.283 :toNumber;
+        %tmp.285 = invoke %tmp.283 %tmp.284();
+        invoke %tmp.279 %tmp.280(%tmp.285);
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_78_45_80_12_stop:
+        goto @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_78_17_80_12_if_end;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_78_17_80_12_if_end:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_75_17_80_12_if_end:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_72_17_80_12_if_end:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_69_17_80_12_if_end:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_66_17_80_12_if_end:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_63_17_80_12_if_end:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_60_17_80_12_if_end:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_57_17_80_12_if_end:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_54_12_80_12_if_end:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 81 12 ]
+        symbol [ WatchUi %tmp.286 81 12 19 ];
+        %tmp.286 = getm $.Toybox.WatchUi;
+        symbol [ popView %tmp.287 81 20 27 ];
+        %tmp.287 = getv function %tmp.286 :popView;
+        symbol [ WatchUi %tmp.288 81 28 35 ];
+        %tmp.288 = getm $.Toybox.WatchUi;
+        symbol [ SLIDE_IMMEDIATE %tmp.289 81 36 51 ];
+        %tmp.289 = getv %tmp.288 :SLIDE_IMMEDIATE;
+        invoke %tmp.286 %tmp.287(%tmp.289);
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 82 12 ]
+        symbol [ WatchUi %tmp.290 82 12 19 ];
+        %tmp.290 = getm $.Toybox.WatchUi;
+        symbol [ popView %tmp.291 82 20 27 ];
+        %tmp.291 = getv function %tmp.290 :popView;
+        symbol [ WatchUi %tmp.292 82 28 35 ];
+        %tmp.292 = getm $.Toybox.WatchUi;
+        symbol [ SLIDE_IMMEDIATE %tmp.293 82 36 51 ];
+        %tmp.293 = getv %tmp.292 :SLIDE_IMMEDIATE;
+        invoke %tmp.290 %tmp.291(%tmp.293);
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 83 12 ]
+        [ "C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_53_13_91_8_start" "C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_53_13_91_8_stop" ]
+        %menu.8 = local;
+        symbol [ menu %menu.8 83 16 20 ];
+        symbol [ WatchUi %tmp.296 83 27 34 ];
+        %tmp.296 = getm $.Toybox.WatchUi;
+        symbol [ Menu2 %tmp.297 83 35 40 ];
+        %tmp.297 = getv function ? %tmp.296 :Menu2;
+        %tmp.298 = null;
+        %tmp.294 = newc %tmp.297 (%tmp.298);
+        lputv %menu.8 %tmp.294;
+        symbol [ menu %menu.8 83 16 20 ];
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 84 12 ]
+        %tmp.299 = lgetv %menu.8;
+        symbol [ menu %tmp.299 84 12 16 ];
+        symbol [ setTitle %tmp.300 84 17 25 ];
+        %tmp.300 = getv function %tmp.299 :setTitle;
+        symbol [ common %tmp.302 84 26 32 ];
+        %tmp.302 = getv ? :common;
+        symbol [ settingsTitle %tmp.303 84 33 46 ];
+        %tmp.303 = getv %tmp.302 :settingsTitle;
+        invoke %tmp.299 %tmp.300(%tmp.303);
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 85 12 ]
+        %tmp.304 = lgetv %menu.8;
+        symbol [ menu %tmp.304 85 12 16 ];
+        symbol [ addItem %tmp.305 85 17 24 ];
+        %tmp.305 = getv function %tmp.304 :addItem;
+        symbol [ WatchUi %tmp.308 85 29 36 ];
+        %tmp.308 = getm $.Toybox.WatchUi;
+        symbol [ MenuItem %tmp.309 85 37 45 ];
+        %tmp.309 = getv function ? %tmp.308 :MenuItem;
+        symbol [ common %tmp.311 85 46 52 ];
+        %tmp.311 = getv ? :common;
+        symbol [ beatsPerBar %tmp.312 85 53 64 ];
+        %tmp.312 = getv %tmp.311 :beatsPerBar;
+        %tmp.313 = lgetv %ctrl.2;
+        symbol [ ctrl %tmp.313 85 66 70 ];
+        symbol [ getBeatsPerBar %tmp.314 85 71 85 ];
+        %tmp.314 = getv function %tmp.313 :getBeatsPerBar;
+        %tmp.315 = invoke %tmp.313 %tmp.314();
+        %tmp.317 = const :one;
+        symbol [ one %tmp.317 85 90 93 const ];
+        %tmp.318 = null;
+        %tmp.306 = newc %tmp.309 (%tmp.312, %tmp.315, %tmp.317, %tmp.318);
+        invoke %tmp.304 %tmp.305(%tmp.306);
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 86 12 ]
+        %tmp.319 = lgetv %menu.8;
+        symbol [ menu %tmp.319 86 12 16 ];
+        symbol [ addItem %tmp.320 86 17 24 ];
+        %tmp.320 = getv function %tmp.319 :addItem;
+        symbol [ WatchUi %tmp.323 86 29 36 ];
+        %tmp.323 = getm $.Toybox.WatchUi;
+        symbol [ MenuItem %tmp.324 86 37 45 ];
+        %tmp.324 = getv function ? %tmp.323 :MenuItem;
+        symbol [ common %tmp.326 86 46 52 ];
+        %tmp.326 = getv ? :common;
+        symbol [ bpmAdd %tmp.327 86 53 59 ];
+        %tmp.327 = getv %tmp.326 :bpmAdd;
+        %tmp.328 = lgetv %ctrl.2;
+        symbol [ ctrl %tmp.328 86 61 65 ];
+        symbol [ getBpmAdd %tmp.329 86 66 75 ];
+        %tmp.329 = getv function %tmp.328 :getBpmAdd;
+        %tmp.330 = invoke %tmp.328 %tmp.329();
+        %tmp.332 = const :two;
+        symbol [ two %tmp.332 86 80 83 const ];
+        %tmp.333 = null;
+        %tmp.321 = newc %tmp.324 (%tmp.327, %tmp.330, %tmp.332, %tmp.333);
+        invoke %tmp.319 %tmp.320(%tmp.321);
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 87 12 ]
+        %tmp.334 = lgetv %menu.8;
+        symbol [ menu %tmp.334 87 12 16 ];
+        symbol [ addItem %tmp.335 87 17 24 ];
+        %tmp.335 = getv function %tmp.334 :addItem;
+        symbol [ WatchUi %tmp.338 87 29 36 ];
+        %tmp.338 = getm $.Toybox.WatchUi;
+        symbol [ MenuItem %tmp.339 87 37 45 ];
+        %tmp.339 = getv function ? %tmp.338 :MenuItem;
+        symbol [ common %tmp.341 87 46 52 ];
+        %tmp.341 = getv ? :common;
+        symbol [ pulseLength %tmp.342 87 53 64 ];
+        %tmp.342 = getv %tmp.341 :pulseLength;
+        %tmp.343 = lgetv %ctrl.2;
+        symbol [ ctrl %tmp.343 87 66 70 ];
+        symbol [ getPulseLength %tmp.344 87 71 85 ];
+        %tmp.344 = getv function %tmp.343 :getPulseLength;
+        %tmp.345 = invoke %tmp.343 %tmp.344();
+        %tmp.347 = const :three;
+        symbol [ three %tmp.347 87 90 95 const ];
+        %tmp.348 = null;
+        %tmp.336 = newc %tmp.339 (%tmp.342, %tmp.345, %tmp.347, %tmp.348);
+        invoke %tmp.334 %tmp.335(%tmp.336);
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 88 12 ]
+        %tmp.349 = lgetv %menu.8;
+        symbol [ menu %tmp.349 88 12 16 ];
+        symbol [ addItem %tmp.350 88 17 24 ];
+        %tmp.350 = getv function %tmp.349 :addItem;
+        symbol [ WatchUi %tmp.353 88 29 36 ];
+        %tmp.353 = getm $.Toybox.WatchUi;
+        symbol [ MenuItem %tmp.354 88 37 45 ];
+        %tmp.354 = getv function ? %tmp.353 :MenuItem;
+        symbol [ common %tmp.356 88 46 52 ];
+        %tmp.356 = getv ? :common;
+        symbol [ vibeStrength %tmp.357 88 53 65 ];
+        %tmp.357 = getv %tmp.356 :vibeStrength;
+        %tmp.358 = lgetv %ctrl.2;
+        symbol [ ctrl %tmp.358 88 67 71 ];
+        symbol [ getVibeStrength %tmp.359 88 72 87 ];
+        %tmp.359 = getv function %tmp.358 :getVibeStrength;
+        %tmp.360 = invoke %tmp.358 %tmp.359();
+        %tmp.362 = const :four;
+        symbol [ four %tmp.362 88 92 96 const ];
+        %tmp.363 = null;
+        %tmp.351 = newc %tmp.354 (%tmp.357, %tmp.360, %tmp.362, %tmp.363);
+        invoke %tmp.349 %tmp.350(%tmp.351);
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 89 12 ]
+        %tmp.364 = lgetv %menu.8;
+        symbol [ menu %tmp.364 89 12 16 ];
+        symbol [ addItem %tmp.365 89 17 24 ];
+        %tmp.365 = getv function %tmp.364 :addItem;
+        symbol [ WatchUi %tmp.368 89 29 36 ];
+        %tmp.368 = getm $.Toybox.WatchUi;
+        symbol [ MenuItem %tmp.369 89 37 45 ];
+        %tmp.369 = getv function ? %tmp.368 :MenuItem;
+        symbol [ common %tmp.371 89 46 52 ];
+        %tmp.371 = getv ? :common;
+        symbol [ reset %tmp.372 89 53 58 ];
+        %tmp.372 = getv %tmp.371 :reset;
+        %tmp.373 = null;
+        %tmp.375 = const :five;
+        symbol [ five %tmp.375 89 67 71 const ];
+        %tmp.376 = null;
+        %tmp.366 = newc %tmp.369 (%tmp.372, %tmp.373, %tmp.375, %tmp.376);
+        invoke %tmp.364 %tmp.365(%tmp.366);
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 90 12 ]
+        symbol [ WatchUi %tmp.377 90 12 19 ];
+        %tmp.377 = getm $.Toybox.WatchUi;
+        symbol [ pushView %tmp.378 90 20 28 ];
+        %tmp.378 = getv function %tmp.377 :pushView;
+        %tmp.379 = lgetv %menu.8;
+        symbol [ menu %tmp.379 90 29 33 ];
+        symbol [ MetronomeSettingsMenuDelegate %tmp.383 90 39 68 ];
+        %tmp.383 = getv ? :MetronomeSettingsMenuDelegate;
+        %tmp.380 = newc %tmp.383 ();
+        symbol [ WatchUi %tmp.384 90 72 79 ];
+        %tmp.384 = getm $.Toybox.WatchUi;
+        symbol [ SLIDE_RIGHT %tmp.385 90 80 91 ];
+        %tmp.385 = getv %tmp.384 :SLIDE_RIGHT;
+        invoke %tmp.377 %tmp.378(%tmp.379, %tmp.380, %tmp.385);
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_53_13_91_8_stop:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_49_13_91_8_if_end:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_41_13_91_8_if_end:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_33_13_91_8_if_end:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_26_13_91_8_if_end:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_18_8_91_8_if_end:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_15_56_92_4_stop:
+    }
+    [ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc"; @line = 94; @symbol_functiondef = [onBack,94,13,19]; ]
+    function onBack() as Void {
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_94_30_96_4_start:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc" 95 8 ]
+        symbol [ WatchUi %tmp.1 95 8 15 ];
+        %tmp.1 = getm $.Toybox.WatchUi;
+        symbol [ popView %tmp.2 95 16 23 ];
+        %tmp.2 = getv function %tmp.1 :popView;
+        symbol [ WatchUi %tmp.3 95 24 31 ];
+        %tmp.3 = getm $.Toybox.WatchUi;
+        symbol [ SLIDE_RIGHT %tmp.4 95 32 43 ];
+        %tmp.4 = getv %tmp.3 :SLIDE_RIGHT;
+        invoke %tmp.1 %tmp.2(%tmp.4);
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeMenuDelegate_mc_94_30_96_4_stop:
+    }
+}
+[ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeMenuDelegate.mc"; @line = 1; ]
+<init> {
+}
