@@ -4,7 +4,6 @@ import Toybox.WatchUi;
 
 class MetronomeSettingsMenuDelegate extends WatchUi.Menu2InputDelegate {
 
-    const common = new MetronomeAppCommon();
     var app;
 
     function initialize() {
@@ -17,7 +16,7 @@ class MetronomeSettingsMenuDelegate extends WatchUi.Menu2InputDelegate {
         var ctrl = app.getController();
         if (itemId == :one) { // beats per bar
             var menu = new WatchUi.Menu2(null);
-            menu.setTitle(common.beatsPerBar);
+            menu.setTitle(MetronomeAppCommon.beatsPerBar);
             for (var i=1; i<=16; i++) {
                 menu.addItem(new WatchUi.MenuItem(i.toString(), null, :beatsPerBar, null));
             }
@@ -25,14 +24,14 @@ class MetronomeSettingsMenuDelegate extends WatchUi.Menu2InputDelegate {
         } 
         else if (itemId == :two) { // bpm add
             var menu = new WatchUi.Menu2(null);
-            menu.setTitle(common.bpmAdd);
+            menu.setTitle(MetronomeAppCommon.bpmAdd);
             menu.addItem(new WatchUi.MenuItem("1 bpm", null, :bpmOne, null));
             menu.addItem(new WatchUi.MenuItem("5 bpm", null, :bpmTwo, null));
             WatchUi.pushView(menu, new MetronomeSettingsMenuDelegate(), WatchUi.SLIDE_LEFT);
         }
         else if (itemId == :three) { // pulse length
             var menu = new WatchUi.Menu2(null);
-            menu.setTitle(common.pulseLength);
+            menu.setTitle(MetronomeAppCommon.pulseLength);
             menu.addItem(new WatchUi.MenuItem("50 ms", null, :pulseOne, null));
             menu.addItem(new WatchUi.MenuItem("80 ms", null, :pulseTwo, null));
             menu.addItem(new WatchUi.MenuItem("100 ms", null, :pulseThree, null));
@@ -40,7 +39,7 @@ class MetronomeSettingsMenuDelegate extends WatchUi.Menu2InputDelegate {
         }
         else if (itemId == :four) { // vibe strength
             var menu = new WatchUi.Menu2(null);
-            menu.setTitle(common.vibeStrength);
+            menu.setTitle(MetronomeAppCommon.vibeStrength);
             menu.addItem(new WatchUi.MenuItem("60%", null, :vibeOne, null));
             menu.addItem(new WatchUi.MenuItem("75%", null, :vibeTwo, null));
             menu.addItem(new WatchUi.MenuItem("100%", null, :vibeThree, null));
@@ -51,6 +50,11 @@ class MetronomeSettingsMenuDelegate extends WatchUi.Menu2InputDelegate {
             WatchUi.popView(WatchUi.SLIDE_RIGHT);
         }
         else {
+            // Sub-selection: save the chosen value, pop only the submenu,
+            // and refresh the corresponding sub-label on the parent settings menu.
+            var parentId = null;
+            var newSubLabel = null;
+
             if (itemId == :vibeOne) {
                 ctrl.saveVibeStrength(60);
             }
@@ -78,16 +82,37 @@ class MetronomeSettingsMenuDelegate extends WatchUi.Menu2InputDelegate {
             else if (itemId == :beatsPerBar) {
                 ctrl.saveBeatsPerBar(item.getLabel().toNumber());
             }
-            WatchUi.popView(WatchUi.SLIDE_IMMEDIATE);
-            WatchUi.popView(WatchUi.SLIDE_IMMEDIATE);
-            var menu = new WatchUi.Menu2(null);
-            menu.setTitle(common.settingsTitle);
-            menu.addItem(new WatchUi.MenuItem(common.beatsPerBar, ctrl.getBeatsPerBar(), :one, null));
-            menu.addItem(new WatchUi.MenuItem(common.bpmAdd, ctrl.getBpmAdd(), :two, null));
-            menu.addItem(new WatchUi.MenuItem(common.pulseLength, ctrl.getPulseLength(), :three, null));
-            menu.addItem(new WatchUi.MenuItem(common.vibeStrength, ctrl.getVibeStrength(), :four, null));
-            menu.addItem(new WatchUi.MenuItem(common.reset, null, :five, null));
-            WatchUi.pushView(menu, new MetronomeSettingsMenuDelegate(), WatchUi.SLIDE_RIGHT);
+
+            if (itemId == :vibeOne || itemId == :vibeTwo || itemId == :vibeThree) {
+                parentId = :four;
+                newSubLabel = ctrl.getVibeStrength();
+            }
+            else if (itemId == :pulseOne || itemId == :pulseTwo || itemId == :pulseThree) {
+                parentId = :three;
+                newSubLabel = ctrl.getPulseLength();
+            }
+            else if (itemId == :bpmOne || itemId == :bpmTwo) {
+                parentId = :two;
+                newSubLabel = ctrl.getBpmAdd();
+            }
+            else if (itemId == :beatsPerBar) {
+                parentId = :one;
+                newSubLabel = ctrl.getBeatsPerBar();
+            }
+
+            WatchUi.popView(WatchUi.SLIDE_RIGHT);
+
+            var settingsMenu = app.settingsMenu;
+            if (settingsMenu != null && parentId != null) {
+                var idx = settingsMenu.findItemById(parentId);
+                if (idx != null && idx >= 0) {
+                    var parentItem = settingsMenu.getItem(idx);
+                    if (parentItem != null) {
+                        parentItem.setSubLabel(newSubLabel);
+                    }
+                }
+                WatchUi.requestUpdate();
+            }
         }
     }
 

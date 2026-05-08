@@ -12,7 +12,6 @@ class MetronomeController {
     hidden var bpmAdd;
     hidden var beatsPerBar;
     hidden var currentBeat = -1;
-    const common = new $.MetronomeAppCommon();
 
     function initialize() {
         var bpmStore = Storage.getValue("bpm");
@@ -21,11 +20,11 @@ class MetronomeController {
         var bpmAddStore = Storage.getValue("bpmAdd");
         var beatsPerBarStore = Storage.getValue("beatsPerBar");
 
-        bpm = (bpmStore == null) ? common.defaultBpm : bpmStore;
-        vibeStrength = (vibeStrengthStore == null) ? common.defaultVibeStrength : vibeStrengthStore;
-        pulseLength = (pulseLengthStore == null) ? common.defaultPulseLength : pulseLengthStore;
-        bpmAdd = (bpmAddStore == null) ? common.defaultBpmAdd : bpmAddStore;
-        beatsPerBar = (beatsPerBarStore == null) ? common.defaultBeatsPerBar : beatsPerBarStore;
+        bpm = (bpmStore == null) ? MetronomeAppCommon.defaultBpm : bpmStore;
+        vibeStrength = (vibeStrengthStore == null) ? MetronomeAppCommon.defaultVibeStrength : vibeStrengthStore;
+        pulseLength = (pulseLengthStore == null) ? MetronomeAppCommon.defaultPulseLength : pulseLengthStore;
+        bpmAdd = (bpmAddStore == null) ? MetronomeAppCommon.defaultBpmAdd : bpmAddStore;
+        beatsPerBar = (beatsPerBarStore == null) ? MetronomeAppCommon.defaultBeatsPerBar : beatsPerBarStore;
     }
 
     function onBeat() as Void {
@@ -70,7 +69,7 @@ class MetronomeController {
         }
 
         backlightTimer = new Timer.Timer();
-        backlightTimer.start(method(:turnOffBacklight), common.screenBacklightTimeout, true);
+        backlightTimer.start(method(:turnOffBacklight), MetronomeAppCommon.screenBacklightTimeout, true);
     }
 
     function stopBacklightTimer() {
@@ -139,12 +138,12 @@ class MetronomeController {
     }
 
     function resetSettings() {
-        bpm = common.defaultBpm;
+        bpm = MetronomeAppCommon.defaultBpm;
         saveBpm();
-        saveVibeStrength(common.defaultVibeStrength);
-        savePulseLength(common.defaultPulseLength);
-        saveBpmAdd(common.defaultBpmAdd);
-        saveBeatsPerBar(common.defaultBeatsPerBar);
+        saveVibeStrength(MetronomeAppCommon.defaultVibeStrength);
+        savePulseLength(MetronomeAppCommon.defaultPulseLength);
+        saveBpmAdd(MetronomeAppCommon.defaultBpmAdd);
+        saveBeatsPerBar(MetronomeAppCommon.defaultBeatsPerBar);
     }
 
     private function updateInterval() {

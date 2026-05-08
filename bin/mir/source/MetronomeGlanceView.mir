@@ -1,162 +1,122 @@
 [ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Application,1,14,25]; ]
 import Toybox.Application;
-[ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc"; @line = 2; @symbol_usingdef<0> = [Toybox,2,6,12]; @symbol_usingdef<1> = [WatchUi,2,13,20]; ]
-using Toybox.WatchUi;
-[ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc"; @line = 3; @symbol_usingdef<0> = [Toybox,3,6,12]; @symbol_usingdef<1> = [Graphics,3,13,21]; ]
-using Toybox.Graphics;
-[ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc"; @line = 4; @symbol_usingdef<0> = [Toybox,4,6,12]; @symbol_usingdef<1> = [System,4,13,19]; ]
-using Toybox.System;
-[ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc"; @line = 6; @symbol_classdef = [MetronomeGlanceView,6,6,25]; @symbol_extends<0> = [WatchUi,6,34,41]; @symbol_extends<1> = [GlanceView,6,42,52]; ]
+[ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [Graphics,2,14,22]; ]
+import Toybox.Graphics;
+[ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [System,3,14,20]; ]
+import Toybox.System;
+[ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc"; @line = 4; @symbol_importdef<0> = [Toybox,4,7,13]; @symbol_importdef<1> = [WatchUi,4,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc"; @line = 7; glance = true; @symbol_classdef = [MetronomeGlanceView,7,6,25]; @symbol_extends<0> = [WatchUi,7,34,41]; @symbol_extends<1> = [GlanceView,7,42,52]; ]
 class MetronomeGlanceView extends WatchUi.GlanceView {
-    [ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc"; @line = 6; ]
+    [ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc"; @line = 7; ]
     <init> {
     }
-    [ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc"; @line = 6; ]
+    [ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc"; @line = 7; ]
     static
     <init> {
     }
-    [ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc"; @line = 8; @symbol_functiondef = [initialize,8,13,23]; ]
+    [ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc"; @line = 9; @symbol_functiondef = [initialize,9,13,23]; ]
     function initialize() as Void {
-C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_8_26_10_4_start:
-[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc" 9 8 ]
-        symbol [ GlanceView %tmp.2 9 8 18 ];
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_9_26_11_4_start:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc" 10 8 ]
+        symbol [ GlanceView %tmp.2 10 8 18 ];
         %tmp.2 = getv ? :GlanceView;
-        symbol [ initialize %tmp.3 9 19 29 ];
+        symbol [ initialize %tmp.3 10 19 29 ];
         %tmp.3 = getv function %tmp.2 :initialize;
         invoke %tmp.2 %tmp.3();
-C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_8_26_10_4_stop:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_9_26_11_4_stop:
     }
-    [ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc"; @line = 12; @symbol_functiondef = [onUpdate,12,13,21]; @symbol_param<0> = [dc,12,22,24]; ]
+    [ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc"; @line = 13; @symbol_functiondef = [onUpdate,13,13,21]; @symbol_param<0> = [dc,13,22,24]; ]
     function onUpdate(dc) {
-C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_12_26_18_4_start:
-[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc" 13 8 ]
-        [ "C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_12_26_18_4_start" "C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_12_26_18_4_stop" ]
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_13_26_19_4_start:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc" 14 8 ]
+        [ "C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_13_26_19_4_start" "C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_13_26_19_4_stop" ]
         %bpm.1 = local;
-        symbol [ bpm %bpm.1 13 12 15 ];
-        symbol [ Storage %tmp.2 13 18 25 ];
+        symbol [ bpm %bpm.1 14 12 15 ];
+        symbol [ Storage %tmp.2 14 18 25 ];
         %tmp.2 = getv ? :Storage;
-        symbol [ getValue %tmp.3 13 26 34 ];
+        symbol [ getValue %tmp.3 14 26 34 ];
         %tmp.3 = getv function %tmp.2 :getValue;
         %tmp.4 = "bpm";
         %tmp.5 = invoke %tmp.2 %tmp.3(%tmp.4);
         lputv %bpm.1 %tmp.5;
-        symbol [ bpm %bpm.1 13 12 15 ];
-[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc" 14 8 ]
-C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_14_8_14_37_if_stmt:
+        symbol [ bpm %bpm.1 14 12 15 ];
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc" 15 8 ]
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_15_8_15_37_if_stmt:
         %tmp.6 = lgetv %bpm.1;
-        symbol [ bpm %tmp.6 14 12 15 ];
+        symbol [ bpm %tmp.6 15 12 15 ];
         %tmp.7 = null;
         %tmp.8 = eq %tmp.6 %tmp.7;
-        bf %tmp.8 @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_14_8_14_37_if_end;
-C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_14_8_14_37_if_true:
-C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_14_25_14_37_start:
-[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc" 14 27 ]
+        bf %tmp.8 @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_15_8_15_37_if_end;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_15_8_15_37_if_true:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_15_25_15_37_start:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc" 15 27 ]
         %tmp.9 = 60;
         lputv %bpm.1 %tmp.9;
-        symbol [ bpm %bpm.1 14 27 30 ];
-C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_14_25_14_37_stop:
-        goto @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_14_8_14_37_if_end;
-C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_14_8_14_37_if_end:
-[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc" 15 8 ]
-        [ "C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_12_26_18_4_start" "C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_12_26_18_4_stop" ]
+        symbol [ bpm %bpm.1 15 27 30 ];
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_15_25_15_37_stop:
+        goto @C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_15_8_15_37_if_end;
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_15_8_15_37_if_end:
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc" 16 8 ]
+        [ "C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_13_26_19_4_start" "C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_13_26_19_4_stop" ]
         %text.2 = local;
-        symbol [ text %text.2 15 12 16 ];
+        symbol [ text %text.2 16 12 16 ];
         %tmp.10 = "BPM: ";
         %tmp.11 = lgetv %bpm.1;
-        symbol [ bpm %tmp.11 15 29 32 ];
-        symbol [ toString %tmp.12 15 33 41 ];
+        symbol [ bpm %tmp.11 16 29 32 ];
+        symbol [ toString %tmp.12 16 33 41 ];
         %tmp.12 = getv function %tmp.11 :toString;
         %tmp.13 = invoke %tmp.11 %tmp.12();
         %tmp.14 = add %tmp.10 %tmp.13;
         lputv %text.2 %tmp.14;
-        symbol [ text %text.2 15 12 16 ];
-[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc" 16 8 ]
+        symbol [ text %text.2 16 12 16 ];
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc" 17 8 ]
         %tmp.15 = lgetv %dc;
-        symbol [ dc %tmp.15 16 8 10 ];
-        symbol [ setColor %tmp.16 16 11 19 ];
+        symbol [ dc %tmp.15 17 8 10 ];
+        symbol [ setColor %tmp.16 17 11 19 ];
         %tmp.16 = getv function %tmp.15 :setColor;
         %tmp.17 = 0xffffff;
-        symbol [ Graphics %tmp.18 16 30 38 ];
+        symbol [ Graphics %tmp.18 17 30 38 ];
         %tmp.18 = getm $.Toybox.Graphics;
-        symbol [ COLOR_TRANSPARENT %tmp.19 16 39 56 ];
+        symbol [ COLOR_TRANSPARENT %tmp.19 17 39 56 ];
         %tmp.19 = getv %tmp.18 :COLOR_TRANSPARENT;
         invoke %tmp.15 %tmp.16(%tmp.17, %tmp.19);
-[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc" 17 8 ]
+[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc" 18 8 ]
         %tmp.20 = lgetv %dc;
-        symbol [ dc %tmp.20 17 8 10 ];
-        symbol [ drawText %tmp.21 17 11 19 ];
+        symbol [ dc %tmp.20 18 8 10 ];
+        symbol [ drawText %tmp.21 18 11 19 ];
         %tmp.21 = getv function %tmp.20 :drawText;
         %tmp.22 = lgetv %dc;
-        symbol [ dc %tmp.22 17 20 22 ];
-        symbol [ getWidth %tmp.23 17 23 31 ];
+        symbol [ dc %tmp.22 18 20 22 ];
+        symbol [ getWidth %tmp.23 18 23 31 ];
         %tmp.23 = getv function %tmp.22 :getWidth;
         %tmp.24 = invoke %tmp.22 %tmp.23();
         %tmp.25 = 3;
         %tmp.26 = div %tmp.24 %tmp.25;
         %tmp.27 = lgetv %dc;
-        symbol [ dc %tmp.27 17 37 39 ];
-        symbol [ getHeight %tmp.28 17 40 49 ];
+        symbol [ dc %tmp.27 18 37 39 ];
+        symbol [ getHeight %tmp.28 18 40 49 ];
         %tmp.28 = getv function %tmp.27 :getHeight;
         %tmp.29 = invoke %tmp.27 %tmp.28();
         %tmp.30 = 2;
         %tmp.31 = div %tmp.29 %tmp.30;
-        symbol [ Graphics %tmp.32 17 55 63 ];
+        symbol [ Graphics %tmp.32 18 55 63 ];
         %tmp.32 = getm $.Toybox.Graphics;
-        symbol [ FONT_SMALL %tmp.33 17 64 74 ];
+        symbol [ FONT_SMALL %tmp.33 18 64 74 ];
         %tmp.33 = getv %tmp.32 :FONT_SMALL;
         %tmp.34 = lgetv %text.2;
-        symbol [ text %tmp.34 17 76 80 ];
-        symbol [ Graphics %tmp.35 17 82 90 ];
+        symbol [ text %tmp.34 18 76 80 ];
+        symbol [ Graphics %tmp.35 18 82 90 ];
         %tmp.35 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_CENTER %tmp.36 17 91 110 ];
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.36 18 91 110 ];
         %tmp.36 = getv %tmp.35 :TEXT_JUSTIFY_CENTER;
-        symbol [ Graphics %tmp.37 17 113 121 ];
+        symbol [ Graphics %tmp.37 18 113 121 ];
         %tmp.37 = getm $.Toybox.Graphics;
-        symbol [ TEXT_JUSTIFY_VCENTER %tmp.38 17 122 142 ];
+        symbol [ TEXT_JUSTIFY_VCENTER %tmp.38 18 122 142 ];
         %tmp.38 = getv %tmp.37 :TEXT_JUSTIFY_VCENTER;
         %tmp.39 = bitor %tmp.36 %tmp.38;
         invoke %tmp.20 %tmp.21(%tmp.26, %tmp.31, %tmp.33, %tmp.34, %tmp.39);
-C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_12_26_18_4_stop:
-    }
-    [ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc"; @line = 21; @symbol_functiondef = [onSelect,21,13,21]; ]
-    function onSelect() {
-C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_21_24_31_4_start:
-[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc" 22 8 ]
-        [ "C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_21_24_31_4_start" "C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_21_24_31_4_stop" ]
-        %app.1 = local;
-        symbol [ app %app.1 22 12 15 ];
-        %tmp.1 = self;
-        symbol [ getApp %tmp.2 22 18 24 ];
-        %tmp.2 = getv function %tmp.1 :getApp;
-        %tmp.3 = invoke %tmp.1 %tmp.2();
-        lputv %app.1 %tmp.3;
-        symbol [ app %app.1 22 12 15 ];
-[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc" 23 8 ]
-        %tmp.4 = lgetv %app.1;
-        symbol [ app %tmp.4 23 8 11 ];
-        %tmp.5 = true;
-        symbol [ userStarted ? 23 12 23 ];
-        putv %tmp.4 :userStarted %tmp.5;
-[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc" 25 8 ]
-        symbol [ WatchUi %tmp.6 25 8 15 ];
-        %tmp.6 = getm $.Toybox.WatchUi;
-        symbol [ pushView %tmp.7 25 16 24 ];
-        %tmp.7 = getv function %tmp.6 :pushView;
-        symbol [ MetronomeView %tmp.11 26 16 29 ];
-        %tmp.11 = getv ? :MetronomeView;
-        %tmp.8 = newc %tmp.11 ();
-        symbol [ MetronomeDelegate %tmp.15 27 16 33 ];
-        %tmp.15 = getv ? :MetronomeDelegate;
-        %tmp.12 = newc %tmp.15 ();
-        symbol [ WatchUi %tmp.16 28 12 19 ];
-        %tmp.16 = getm $.Toybox.WatchUi;
-        symbol [ SLIDE_UP %tmp.17 28 20 28 ];
-        %tmp.17 = getv %tmp.16 :SLIDE_UP;
-        invoke %tmp.6 %tmp.7(%tmp.8, %tmp.12, %tmp.17);
-[ "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc" 30 8 ]
-        %tmp.18 = true;
-        ret %tmp.18;
-C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_21_24_31_4_stop:
+C__Users_myles_Code_ConnectIQ_garmin_metronome_source_MetronomeGlanceView_mc_13_26_19_4_stop:
     }
 }
 [ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeGlanceView.mc"; @line = 1; ]

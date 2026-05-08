@@ -1,4 +1,4 @@
-class MetronomeAppCommon {
+module MetronomeAppCommon {
     const settingsTitle = "Settings";
     const vibeStrength = "Vibration Strength";
     const pulseLength = "Pulse Length";
@@ -12,5 +12,5 @@ class MetronomeAppCommon {
     const defaultBpmAdd = 1;
     const defaultBeatsPerBar = 1;
 
-    const screenBacklightTimeout = 10000; // ms
+    const screenBacklightTimeout = 10000; // ms — interval to re-enforce backlight off
 }

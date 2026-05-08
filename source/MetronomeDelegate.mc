@@ -4,7 +4,6 @@ import Toybox.WatchUi;
 class MetronomeDelegate extends WatchUi.BehaviorDelegate {
 
     var app;
-    const common = new $.MetronomeAppCommon();
 
     function initialize() {
         BehaviorDelegate.initialize();
@@ -54,13 +53,14 @@ class MetronomeDelegate extends WatchUi.BehaviorDelegate {
         var ctrl = app.getController();
         ctrl.stopMetronome();
         var menu = new WatchUi.Menu2(null);
-        menu.setTitle(common.settingsTitle);
-        menu.addItem(new WatchUi.MenuItem(common.beatsPerBar, ctrl.getBeatsPerBar(), :one, null));
-        menu.addItem(new WatchUi.MenuItem(common.bpmAdd, ctrl.getBpmAdd(), :two, null));
-        menu.addItem(new WatchUi.MenuItem(common.pulseLength, ctrl.getPulseLength(), :three, null));
-        menu.addItem(new WatchUi.MenuItem(common.vibeStrength, ctrl.getVibeStrength(), :four, null));
-        menu.addItem(new WatchUi.MenuItem(common.reset, null, :five, null));
+        menu.setTitle(MetronomeAppCommon.settingsTitle);
+        menu.addItem(new WatchUi.MenuItem(MetronomeAppCommon.beatsPerBar, ctrl.getBeatsPerBar(), :one, null));
+        menu.addItem(new WatchUi.MenuItem(MetronomeAppCommon.bpmAdd, ctrl.getBpmAdd(), :two, null));
+        menu.addItem(new WatchUi.MenuItem(MetronomeAppCommon.pulseLength, ctrl.getPulseLength(), :three, null));
+        menu.addItem(new WatchUi.MenuItem(MetronomeAppCommon.vibeStrength, ctrl.getVibeStrength(), :four, null));
+        menu.addItem(new WatchUi.MenuItem(MetronomeAppCommon.reset, null, :five, null));
 
+        app.settingsMenu = menu;
         WatchUi.pushView(menu, new MetronomeSettingsMenuDelegate(), WatchUi.SLIDE_UP);
         return true;
     }
