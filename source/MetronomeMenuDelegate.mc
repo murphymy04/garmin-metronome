@@ -45,6 +45,15 @@ class MetronomeSettingsMenuDelegate extends WatchUi.Menu2InputDelegate {
             menu.addItem(new WatchUi.MenuItem("100%", null, :vibeThree, null));
             WatchUi.pushView(menu, new MetronomeSettingsMenuDelegate(), WatchUi.SLIDE_LEFT);
         }
+        else if (itemId == :sound) { // sound preset
+            var menu = new WatchUi.Menu2(null);
+            menu.setTitle(MetronomeAppCommon.sound);
+            menu.addItem(new WatchUi.MenuItem(MetronomeAppCommon.soundOff, null, :soundOff, null));
+            menu.addItem(new WatchUi.MenuItem(MetronomeAppCommon.soundClick, null, :soundClick, null));
+            menu.addItem(new WatchUi.MenuItem(MetronomeAppCommon.soundWood, null, :soundWood, null));
+            menu.addItem(new WatchUi.MenuItem(MetronomeAppCommon.soundSoft, null, :soundSoft, null));
+            WatchUi.pushView(menu, new MetronomeSettingsMenuDelegate(), WatchUi.SLIDE_LEFT);
+        }
         else if (itemId == :five) { // reset settings
             ctrl.resetSettings();
             WatchUi.popView(WatchUi.SLIDE_RIGHT);
@@ -82,6 +91,18 @@ class MetronomeSettingsMenuDelegate extends WatchUi.Menu2InputDelegate {
             else if (itemId == :beatsPerBar) {
                 ctrl.saveBeatsPerBar(item.getLabel().toNumber());
             }
+            else if (itemId == :soundOff) {
+                ctrl.saveSoundPreset(MetronomeAppCommon.soundOff);
+            }
+            else if (itemId == :soundClick) {
+                ctrl.saveSoundPreset(MetronomeAppCommon.soundClick);
+            }
+            else if (itemId == :soundWood) {
+                ctrl.saveSoundPreset(MetronomeAppCommon.soundWood);
+            }
+            else if (itemId == :soundSoft) {
+                ctrl.saveSoundPreset(MetronomeAppCommon.soundSoft);
+            }
 
             if (itemId == :vibeOne || itemId == :vibeTwo || itemId == :vibeThree) {
                 parentId = :four;
@@ -98,6 +119,11 @@ class MetronomeSettingsMenuDelegate extends WatchUi.Menu2InputDelegate {
             else if (itemId == :beatsPerBar) {
                 parentId = :one;
                 newSubLabel = ctrl.getBeatsPerBar();
+            }
+            else if (itemId == :soundOff || itemId == :soundClick
+                  || itemId == :soundWood || itemId == :soundSoft) {
+                parentId = :sound;
+                newSubLabel = ctrl.getSoundPreset();
             }
 
             WatchUi.popView(WatchUi.SLIDE_RIGHT);
