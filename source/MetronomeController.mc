@@ -81,12 +81,12 @@ class MetronomeController {
 
     function updateBpm(add as Boolean) as Void {
         if (add) {
-            if (bpm <= 245) { // upper bound
+            if ((bpm + bpmAdd) <= MetronomeAppCommon.maxBpm) { // upper bound
                 bpm += bpmAdd;
             }
         }
         else {
-            if (bpm >= 35) { // lower bound
+            if ((bpm - bpmAdd) >= MetronomeAppCommon.minBpm) { // lower bound
                 bpm -= bpmAdd;
             }
         }
@@ -115,6 +115,16 @@ class MetronomeController {
 
     function saveBpm() {
         Storage.setValue("bpm", bpm);
+    }
+
+    // Set BPM to an absolute value, clamping to the supported range.
+    // Caller is responsible for restarting the metronome if it should resume.
+    function setBpm(newBpm as Number) as Void {
+        if (newBpm < MetronomeAppCommon.minBpm) { newBpm = MetronomeAppCommon.minBpm; }
+        if (newBpm > MetronomeAppCommon.maxBpm) { newBpm = MetronomeAppCommon.maxBpm; }
+        bpm = newBpm;
+        updateInterval();
+        saveBpm();
     }
 
     function saveVibeStrength(newVibeStrength) {

@@ -1,0 +1,16 @@
+<layout id="TapTempoLayout" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <label id="tapTempoTitle"
+           x="center" y="20%"
+           font="Graphics.FONT_SMALL"
+           text="@Strings.tapTempoTitle"
+           justification="Graphics.TEXT_JUSTIFY_CENTER"/>
+    <label id="tapTempoBpm"
+           x="center" y="center"
+           text="@Strings.tapTempoBpmDefault"
+           justification="Graphics.TEXT_JUSTIFY_CENTER"/>
+    <label id="tapTempoHint"
+           x="center" y="80%"
+           font="Graphics.FONT_TINY"
+           text="@Strings.tapTempoHintStart"
+           justification="Graphics.TEXT_JUSTIFY_CENTER"/>
+</layout>

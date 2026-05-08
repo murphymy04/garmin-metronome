@@ -34,11 +34,17 @@ class MetronomeDelegate extends WatchUi.BehaviorDelegate {
     }
 
     function onSwipe(swipeEvent as SwipeEvent) as Boolean {
-        if (swipeEvent.getDirection() == WatchUi.SWIPE_UP) {
+        var dir = swipeEvent.getDirection();
+        if (dir == WatchUi.SWIPE_UP) {
             return onMenu();
         }
-        else if (swipeEvent.getDirection() == WatchUi.SWIPE_RIGHT) {
+        else if (dir == WatchUi.SWIPE_RIGHT) {
             WatchUi.popView(WatchUi.SLIDE_RIGHT);
+            return true;
+        }
+        else if (dir == WatchUi.SWIPE_LEFT) {
+            var tapView = new MetronomeTapTempoView();
+            WatchUi.pushView(tapView, new MetronomeTapTempoDelegate(tapView), WatchUi.SLIDE_LEFT);
             return true;
         }
         return true;

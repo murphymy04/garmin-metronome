@@ -29,10 +29,27 @@ module Rez {
 
             return [rez_cmp_local_text_bpmLabel, rez_cmp_local_custom_selectable_11939594661139614796, rez_cmp_local_custom_selectable_83741574912206153191] as Array<WatchUi.Drawable>;
         }
+
+        function TapTempoLayout(dc as Graphics.Dc) as Array<WatchUi.Drawable> {
+            var rez_cmp_local_var_dc_getHeight = dc.getHeight();
+
+            var rez_cmp_local_var_dc_getWidth = dc.getWidth();
+
+            var rez_cmp_local_text_tapTempoTitle = new WatchUi.Text({:identifier=>"tapTempoTitle", :locX=>(rez_cmp_local_var_dc_getWidth * 0.5), :locY=>(rez_cmp_local_var_dc_getHeight * (20 / 100.0)), :text=>$.Rez.Strings.tapTempoTitle, :justification=>Graphics.TEXT_JUSTIFY_CENTER, :font=>Graphics.FONT_SMALL});
+
+            var rez_cmp_local_text_tapTempoBpm = new WatchUi.Text({:identifier=>"tapTempoBpm", :locX=>(rez_cmp_local_var_dc_getWidth * 0.5), :locY=>((rez_cmp_local_var_dc_getHeight - dc.getFontHeight(Graphics.FONT_MEDIUM)) * 0.5), :text=>$.Rez.Strings.tapTempoBpmDefault, :justification=>Graphics.TEXT_JUSTIFY_CENTER, :font=>Graphics.FONT_MEDIUM});
+
+            var rez_cmp_local_text_tapTempoHint = new WatchUi.Text({:identifier=>"tapTempoHint", :locX=>(rez_cmp_local_var_dc_getWidth * 0.5), :locY=>(rez_cmp_local_var_dc_getHeight * (80 / 100.0)), :text=>$.Rez.Strings.tapTempoHintStart, :justification=>Graphics.TEXT_JUSTIFY_CENTER, :font=>Graphics.FONT_TINY});
+
+            return [rez_cmp_local_text_tapTempoTitle, rez_cmp_local_text_tapTempoBpm, rez_cmp_local_text_tapTempoHint] as Array<WatchUi.Drawable>;
+        }
     } // Layouts
 
     module Strings {
+        (:initialized) var tapTempoBpmDefault as ResourceId;
+        (:initialized) var tapTempoTitle as ResourceId;
         (:initialized) var bpmLabel as ResourceId;
+        (:initialized) var tapTempoHintStart as ResourceId;
         (:initialized) var prompt as ResourceId;
         (:initialized) var AppName as ResourceId;
     } // Strings

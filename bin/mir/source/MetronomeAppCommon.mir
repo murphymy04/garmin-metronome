@@ -27,6 +27,10 @@ module MetronomeAppCommon {
     const defaultBeatsPerBar = 1;
     [ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeAppCommon.mc"; @line = 15; @position = 10; @symbol_constdef = [screenBacklightTimeout,15,10,32]; ]
     const screenBacklightTimeout = 10000;
+    [ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeAppCommon.mc"; @line = 17; @position = 10; @symbol_constdef = [minBpm,17,10,16]; ]
+    const minBpm = 30;
+    [ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeAppCommon.mc"; @line = 18; @position = 10; @symbol_constdef = [maxBpm,18,10,16]; ]
+    const maxBpm = 250;
 }
 [ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeAppCommon.mc"; @line = 1; ]
 <init> {

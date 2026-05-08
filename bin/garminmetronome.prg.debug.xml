@@ -32,351 +32,451 @@
         <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeApp.mc" id="12" lineNum="46" parent="globals" pc="268435798" symbol="getApp"/>
         <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeApp.mc" id="12" lineNum="47" parent="globals" pc="268435808" symbol="getApp"/>
         <entry filename="c:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\bin\\gen\\006-B4625-00\\source\\Rez.mcgen" id="13" lineNum="7" parent="globals/Rez" pc="268435819" symbol="&lt;init&gt;"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="14" lineNum="5" parent="globals/MetronomeSettingsMenuDelegate" pc="268435839" symbol="&lt;init&gt;"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="15" lineNum="4" parent="globals/MetronomeView" pc="268435851" symbol="&lt;init&gt;"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="16" lineNum="47" parent="globals/MetronomeDelegate" pc="268435863" symbol="onBack"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="16" lineNum="48" parent="globals/MetronomeDelegate" pc="268435865" symbol="onBack"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="16" lineNum="49" parent="globals/MetronomeDelegate" pc="268435880" symbol="onBack"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="17" lineNum="13" parent="globals/MetronomeDelegate" pc="268435882" symbol="onPlusBtn"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="17" lineNum="14" parent="globals/MetronomeDelegate" pc="268435884" symbol="onPlusBtn"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="17" lineNum="15" parent="globals/MetronomeDelegate" pc="268435905" symbol="onPlusBtn"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="18" lineNum="52" parent="globals/MetronomeDelegate" pc="268435907" symbol="onMenu"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="18" lineNum="53" parent="globals/MetronomeDelegate" pc="268435910" symbol="onMenu"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="18" lineNum="54" parent="globals/MetronomeDelegate" pc="268435923" symbol="onMenu"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="18" lineNum="55" parent="globals/MetronomeDelegate" pc="268435931" symbol="onMenu"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="18" lineNum="56" parent="globals/MetronomeDelegate" pc="268435956" symbol="onMenu"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="18" lineNum="57" parent="globals/MetronomeDelegate" pc="268435971" symbol="onMenu"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="18" lineNum="58" parent="globals/MetronomeDelegate" pc="268436021" symbol="onMenu"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="18" lineNum="59" parent="globals/MetronomeDelegate" pc="268436071" symbol="onMenu"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="18" lineNum="60" parent="globals/MetronomeDelegate" pc="268436121" symbol="onMenu"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="18" lineNum="61" parent="globals/MetronomeDelegate" pc="268436171" symbol="onMenu"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="18" lineNum="63" parent="globals/MetronomeDelegate" pc="268436215" symbol="onMenu"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="18" lineNum="64" parent="globals/MetronomeDelegate" pc="268436228" symbol="onMenu"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="18" lineNum="65" parent="globals/MetronomeDelegate" pc="268436263" symbol="onMenu"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="19" lineNum="18" parent="globals/MetronomeDelegate" pc="268436265" symbol="onMinusBtn"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="19" lineNum="19" parent="globals/MetronomeDelegate" pc="268436267" symbol="onMinusBtn"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="19" lineNum="20" parent="globals/MetronomeDelegate" pc="268436288" symbol="onMinusBtn"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="20" lineNum="36" parent="globals/MetronomeDelegate" pc="268436290" symbol="onSwipe"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="20" lineNum="37" parent="globals/MetronomeDelegate" pc="268436292" symbol="onSwipe"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="20" lineNum="38" parent="globals/MetronomeDelegate" pc="268436304" symbol="onSwipe"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="20" lineNum="40" parent="globals/MetronomeDelegate" pc="268436314" symbol="onSwipe"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="20" lineNum="41" parent="globals/MetronomeDelegate" pc="268436327" symbol="onSwipe"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="20" lineNum="42" parent="globals/MetronomeDelegate" pc="268436342" symbol="onSwipe"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="20" lineNum="44" parent="globals/MetronomeDelegate" pc="268436347" symbol="onSwipe"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="21" lineNum="8" parent="globals/MetronomeDelegate" pc="268436349" symbol="initialize"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="21" lineNum="9" parent="globals/MetronomeDelegate" pc="268436351" symbol="initialize"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="21" lineNum="10" parent="globals/MetronomeDelegate" pc="268436363" symbol="initialize"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="22" lineNum="23" parent="globals/MetronomeDelegate" pc="268436377" symbol="onKey"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="22" lineNum="24" parent="globals/MetronomeDelegate" pc="268436380" symbol="onKey"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="22" lineNum="25" parent="globals/MetronomeDelegate" pc="268436389" symbol="onKey"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="22" lineNum="26" parent="globals/MetronomeDelegate" pc="268436413" symbol="onKey"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="22" lineNum="27" parent="globals/MetronomeDelegate" pc="268436434" symbol="onKey"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="22" lineNum="29" parent="globals/MetronomeDelegate" pc="268436448" symbol="onKey"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="22" lineNum="30" parent="globals/MetronomeDelegate" pc="268436472" symbol="onKey"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="22" lineNum="31" parent="globals/MetronomeDelegate" pc="268436493" symbol="onKey"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="22" lineNum="33" parent="globals/MetronomeDelegate" pc="268436507" symbol="onKey"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="23" lineNum="116" parent="globals/MetronomeController" pc="268436509" symbol="saveBpm"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="23" lineNum="117" parent="globals/MetronomeController" pc="268436511" symbol="saveBpm"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="24" lineNum="82" parent="globals/MetronomeController" pc="268436535" symbol="updateBpm"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="24" lineNum="83" parent="globals/MetronomeController" pc="268436537" symbol="updateBpm"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="24" lineNum="84" parent="globals/MetronomeController" pc="268436542" symbol="updateBpm"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="24" lineNum="85" parent="globals/MetronomeController" pc="268436554" symbol="updateBpm"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="24" lineNum="89" parent="globals/MetronomeController" pc="268436578" symbol="updateBpm"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="24" lineNum="90" parent="globals/MetronomeController" pc="268436589" symbol="updateBpm"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="24" lineNum="93" parent="globals/MetronomeController" pc="268436610" symbol="updateBpm"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="25" lineNum="66" parent="globals/MetronomeController" pc="268436618" symbol="startBacklightTimer"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="25" lineNum="67" parent="globals/MetronomeController" pc="268436620" symbol="startBacklightTimer"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="25" lineNum="68" parent="globals/MetronomeController" pc="268436629" symbol="startBacklightTimer"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="25" lineNum="71" parent="globals/MetronomeController" pc="268436644" symbol="startBacklightTimer"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="25" lineNum="72" parent="globals/MetronomeController" pc="268436673" symbol="startBacklightTimer"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="26" lineNum="125" parent="globals/MetronomeController" pc="268436705" symbol="savePulseLength"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="26" lineNum="126" parent="globals/MetronomeController" pc="268436707" symbol="savePulseLength"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="26" lineNum="127" parent="globals/MetronomeController" pc="268436716" symbol="savePulseLength"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="27" lineNum="100" parent="globals/MetronomeController" pc="268436740" symbol="getVibeStrength"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="27" lineNum="101" parent="globals/MetronomeController" pc="268436742" symbol="getVibeStrength"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="28" lineNum="75" parent="globals/MetronomeController" pc="268436760" symbol="stopBacklightTimer"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="28" lineNum="76" parent="globals/MetronomeController" pc="268436762" symbol="stopBacklightTimer"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="28" lineNum="77" parent="globals/MetronomeController" pc="268436771" symbol="stopBacklightTimer"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="28" lineNum="78" parent="globals/MetronomeController" pc="268436783" symbol="stopBacklightTimer"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="29" lineNum="108" parent="globals/MetronomeController" pc="268436795" symbol="getBpmAdd"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="29" lineNum="109" parent="globals/MetronomeController" pc="268436797" symbol="getBpmAdd"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="30" lineNum="140" parent="globals/MetronomeController" pc="268436815" symbol="resetSettings"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="30" lineNum="141" parent="globals/MetronomeController" pc="268436817" symbol="resetSettings"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="30" lineNum="142" parent="globals/MetronomeController" pc="268436826" symbol="resetSettings"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="30" lineNum="143" parent="globals/MetronomeController" pc="268436833" symbol="resetSettings"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="30" lineNum="144" parent="globals/MetronomeController" pc="268436844" symbol="resetSettings"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="30" lineNum="145" parent="globals/MetronomeController" pc="268436855" symbol="resetSettings"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="30" lineNum="146" parent="globals/MetronomeController" pc="268436866" symbol="resetSettings"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="31" lineNum="130" parent="globals/MetronomeController" pc="268436878" symbol="saveBpmAdd"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="31" lineNum="131" parent="globals/MetronomeController" pc="268436880" symbol="saveBpmAdd"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="31" lineNum="132" parent="globals/MetronomeController" pc="268436889" symbol="saveBpmAdd"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="32" lineNum="112" parent="globals/MetronomeController" pc="268436913" symbol="getBeatsPerBar"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="32" lineNum="113" parent="globals/MetronomeController" pc="268436915" symbol="getBeatsPerBar"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="33" lineNum="96" parent="globals/MetronomeController" pc="268436927" symbol="getBpm"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="33" lineNum="97" parent="globals/MetronomeController" pc="268436929" symbol="getBpm"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="34" lineNum="30" parent="globals/MetronomeController" pc="268436941" symbol="onBeat"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="34" lineNum="31" parent="globals/MetronomeController" pc="268436944" symbol="onBeat"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="34" lineNum="31" parent="globals/MetronomeController" pc="268436960" symbol="onBeat"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="34" lineNum="33" parent="globals/MetronomeController" pc="268436964" symbol="onBeat"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="34" lineNum="36" parent="globals/MetronomeController" pc="268436985" symbol="onBeat"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="34" lineNum="37" parent="globals/MetronomeController" pc="268437013" symbol="onBeat"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="34" lineNum="39" parent="globals/MetronomeController" pc="268437041" symbol="onBeat"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="35" lineNum="62" parent="globals/MetronomeController" pc="268437088" symbol="turnOffBacklight"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="35" lineNum="63" parent="globals/MetronomeController" pc="268437090" symbol="turnOffBacklight"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="36" lineNum="104" parent="globals/MetronomeController" pc="268437105" symbol="getPulseLength"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="36" lineNum="105" parent="globals/MetronomeController" pc="268437107" symbol="getPulseLength"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="37" lineNum="54" parent="globals/MetronomeController" pc="268437125" symbol="stopMetronome"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="37" lineNum="55" parent="globals/MetronomeController" pc="268437127" symbol="stopMetronome"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="37" lineNum="56" parent="globals/MetronomeController" pc="268437136" symbol="stopMetronome"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="37" lineNum="57" parent="globals/MetronomeController" pc="268437148" symbol="stopMetronome"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="37" lineNum="59" parent="globals/MetronomeController" pc="268437159" symbol="stopMetronome"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="38" lineNum="149" parent="globals/MetronomeController" pc="268437167" symbol="&lt;globals/MetronomeController/&lt;&gt;updateInterval&gt;"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="38" lineNum="150" parent="globals/MetronomeController" pc="268437169" symbol="&lt;globals/MetronomeController/&lt;&gt;updateInterval&gt;"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="39" lineNum="42" parent="globals/MetronomeController" pc="268437194" symbol="startMetronome"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="39" lineNum="43" parent="globals/MetronomeController" pc="268437196" symbol="startMetronome"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="39" lineNum="44" parent="globals/MetronomeController" pc="268437203" symbol="startMetronome"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="39" lineNum="45" parent="globals/MetronomeController" pc="268437212" symbol="startMetronome"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="39" lineNum="48" parent="globals/MetronomeController" pc="268437227" symbol="startMetronome"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="39" lineNum="49" parent="globals/MetronomeController" pc="268437256" symbol="startMetronome"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="39" lineNum="50" parent="globals/MetronomeController" pc="268437265" symbol="startMetronome"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="39" lineNum="51" parent="globals/MetronomeController" pc="268437298" symbol="startMetronome"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="40" lineNum="135" parent="globals/MetronomeController" pc="268437306" symbol="saveBeatsPerBar"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="40" lineNum="136" parent="globals/MetronomeController" pc="268437308" symbol="saveBeatsPerBar"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="40" lineNum="137" parent="globals/MetronomeController" pc="268437317" symbol="saveBeatsPerBar"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="41" lineNum="120" parent="globals/MetronomeController" pc="268437341" symbol="saveVibeStrength"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="41" lineNum="121" parent="globals/MetronomeController" pc="268437343" symbol="saveVibeStrength"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="41" lineNum="122" parent="globals/MetronomeController" pc="268437352" symbol="saveVibeStrength"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="42" lineNum="16" parent="globals/MetronomeController" pc="268437376" symbol="initialize"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="42" lineNum="17" parent="globals/MetronomeController" pc="268437379" symbol="initialize"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="42" lineNum="18" parent="globals/MetronomeController" pc="268437398" symbol="initialize"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="42" lineNum="19" parent="globals/MetronomeController" pc="268437417" symbol="initialize"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="42" lineNum="20" parent="globals/MetronomeController" pc="268437436" symbol="initialize"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="42" lineNum="21" parent="globals/MetronomeController" pc="268437455" symbol="initialize"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="42" lineNum="23" parent="globals/MetronomeController" pc="268437474" symbol="initialize"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="42" lineNum="24" parent="globals/MetronomeController" pc="268437494" symbol="initialize"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="42" lineNum="25" parent="globals/MetronomeController" pc="268437514" symbol="initialize"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="42" lineNum="26" parent="globals/MetronomeController" pc="268437534" symbol="initialize"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="42" lineNum="27" parent="globals/MetronomeController" pc="268437554" symbol="initialize"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="43" lineNum="119" parent="globals/MetronomeSettingsMenuDelegate" pc="268437575" symbol="onBack"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="43" lineNum="120" parent="globals/MetronomeSettingsMenuDelegate" pc="268437577" symbol="onBack"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="44" lineNum="9" parent="globals/MetronomeSettingsMenuDelegate" pc="268437593" symbol="initialize"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="44" lineNum="10" parent="globals/MetronomeSettingsMenuDelegate" pc="268437595" symbol="initialize"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="44" lineNum="11" parent="globals/MetronomeSettingsMenuDelegate" pc="268437607" symbol="initialize"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="14" parent="globals/MetronomeSettingsMenuDelegate" pc="268437621" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="15" parent="globals/MetronomeSettingsMenuDelegate" pc="268437624" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="16" parent="globals/MetronomeSettingsMenuDelegate" pc="268437633" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="17" parent="globals/MetronomeSettingsMenuDelegate" pc="268437646" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="18" parent="globals/MetronomeSettingsMenuDelegate" pc="268437657" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="19" parent="globals/MetronomeSettingsMenuDelegate" pc="268437682" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="20" parent="globals/MetronomeSettingsMenuDelegate" pc="268437697" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="21" parent="globals/MetronomeSettingsMenuDelegate" pc="268437709" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="23" parent="globals/MetronomeSettingsMenuDelegate" pc="268437765" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="25" parent="globals/MetronomeSettingsMenuDelegate" pc="268437803" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="26" parent="globals/MetronomeSettingsMenuDelegate" pc="268437814" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="27" parent="globals/MetronomeSettingsMenuDelegate" pc="268437839" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="28" parent="globals/MetronomeSettingsMenuDelegate" pc="268437854" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="29" parent="globals/MetronomeSettingsMenuDelegate" pc="268437898" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="30" parent="globals/MetronomeSettingsMenuDelegate" pc="268437942" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="32" parent="globals/MetronomeSettingsMenuDelegate" pc="268437980" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="33" parent="globals/MetronomeSettingsMenuDelegate" pc="268437991" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="34" parent="globals/MetronomeSettingsMenuDelegate" pc="268438016" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="35" parent="globals/MetronomeSettingsMenuDelegate" pc="268438031" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="36" parent="globals/MetronomeSettingsMenuDelegate" pc="268438075" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="37" parent="globals/MetronomeSettingsMenuDelegate" pc="268438119" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="38" parent="globals/MetronomeSettingsMenuDelegate" pc="268438163" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="40" parent="globals/MetronomeSettingsMenuDelegate" pc="268438201" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="41" parent="globals/MetronomeSettingsMenuDelegate" pc="268438212" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="42" parent="globals/MetronomeSettingsMenuDelegate" pc="268438237" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="43" parent="globals/MetronomeSettingsMenuDelegate" pc="268438252" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="44" parent="globals/MetronomeSettingsMenuDelegate" pc="268438296" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="45" parent="globals/MetronomeSettingsMenuDelegate" pc="268438340" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="46" parent="globals/MetronomeSettingsMenuDelegate" pc="268438384" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="48" parent="globals/MetronomeSettingsMenuDelegate" pc="268438422" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="49" parent="globals/MetronomeSettingsMenuDelegate" pc="268438433" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="50" parent="globals/MetronomeSettingsMenuDelegate" pc="268438441" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="55" parent="globals/MetronomeSettingsMenuDelegate" pc="268438459" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="56" parent="globals/MetronomeSettingsMenuDelegate" pc="268438462" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="58" parent="globals/MetronomeSettingsMenuDelegate" pc="268438465" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="59" parent="globals/MetronomeSettingsMenuDelegate" pc="268438476" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="61" parent="globals/MetronomeSettingsMenuDelegate" pc="268438491" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="62" parent="globals/MetronomeSettingsMenuDelegate" pc="268438502" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="64" parent="globals/MetronomeSettingsMenuDelegate" pc="268438517" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="65" parent="globals/MetronomeSettingsMenuDelegate" pc="268438528" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="67" parent="globals/MetronomeSettingsMenuDelegate" pc="268438543" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="68" parent="globals/MetronomeSettingsMenuDelegate" pc="268438554" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="70" parent="globals/MetronomeSettingsMenuDelegate" pc="268438569" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="71" parent="globals/MetronomeSettingsMenuDelegate" pc="268438580" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="73" parent="globals/MetronomeSettingsMenuDelegate" pc="268438595" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="74" parent="globals/MetronomeSettingsMenuDelegate" pc="268438606" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="76" parent="globals/MetronomeSettingsMenuDelegate" pc="268438621" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="77" parent="globals/MetronomeSettingsMenuDelegate" pc="268438632" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="79" parent="globals/MetronomeSettingsMenuDelegate" pc="268438647" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="80" parent="globals/MetronomeSettingsMenuDelegate" pc="268438658" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="82" parent="globals/MetronomeSettingsMenuDelegate" pc="268438673" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="83" parent="globals/MetronomeSettingsMenuDelegate" pc="268438684" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="86" parent="globals/MetronomeSettingsMenuDelegate" pc="268438710" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="87" parent="globals/MetronomeSettingsMenuDelegate" pc="268438743" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="88" parent="globals/MetronomeSettingsMenuDelegate" pc="268438750" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="90" parent="globals/MetronomeSettingsMenuDelegate" pc="268438762" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="91" parent="globals/MetronomeSettingsMenuDelegate" pc="268438795" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="92" parent="globals/MetronomeSettingsMenuDelegate" pc="268438802" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="94" parent="globals/MetronomeSettingsMenuDelegate" pc="268438814" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="95" parent="globals/MetronomeSettingsMenuDelegate" pc="268438836" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="96" parent="globals/MetronomeSettingsMenuDelegate" pc="268438843" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="98" parent="globals/MetronomeSettingsMenuDelegate" pc="268438855" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="99" parent="globals/MetronomeSettingsMenuDelegate" pc="268438866" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="100" parent="globals/MetronomeSettingsMenuDelegate" pc="268438873" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="103" parent="globals/MetronomeSettingsMenuDelegate" pc="268438885" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="105" parent="globals/MetronomeSettingsMenuDelegate" pc="268438900" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="106" parent="globals/MetronomeSettingsMenuDelegate" pc="268438912" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="107" parent="globals/MetronomeSettingsMenuDelegate" pc="268438924" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="108" parent="globals/MetronomeSettingsMenuDelegate" pc="268438938" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="109" parent="globals/MetronomeSettingsMenuDelegate" pc="268438951" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="110" parent="globals/MetronomeSettingsMenuDelegate" pc="268438965" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="111" parent="globals/MetronomeSettingsMenuDelegate" pc="268438971" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="45" lineNum="114" parent="globals/MetronomeSettingsMenuDelegate" pc="268438990" symbol="onSelect"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="46" lineNum="21" parent="globals/MetronomeView" pc="268439005" symbol="onShow"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="46" lineNum="22" parent="globals/MetronomeView" pc="268439007" symbol="onShow"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="47" lineNum="14" parent="globals/MetronomeView" pc="268439026" symbol="onLayout"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="47" lineNum="15" parent="globals/MetronomeView" pc="268439028" symbol="onLayout"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="48" lineNum="52" parent="globals/MetronomeView" pc="268439062" symbol="&lt;globals/MetronomeView/&lt;&gt;updateBpmLabel&gt;"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="48" lineNum="53" parent="globals/MetronomeView" pc="268439065" symbol="&lt;globals/MetronomeView/&lt;&gt;updateBpmLabel&gt;"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="48" lineNum="54" parent="globals/MetronomeView" pc="268439080" symbol="&lt;globals/MetronomeView/&lt;&gt;updateBpmLabel&gt;"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="48" lineNum="55" parent="globals/MetronomeView" pc="268439086" symbol="&lt;globals/MetronomeView/&lt;&gt;updateBpmLabel&gt;"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="49" lineNum="8" parent="globals/MetronomeView" pc="268439124" symbol="initialize"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="49" lineNum="9" parent="globals/MetronomeView" pc="268439126" symbol="initialize"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="49" lineNum="10" parent="globals/MetronomeView" pc="268439138" symbol="initialize"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="50" lineNum="48" parent="globals/MetronomeView" pc="268439152" symbol="onHide"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="50" lineNum="49" parent="globals/MetronomeView" pc="268439154" symbol="onHide"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="51" lineNum="26" parent="globals/MetronomeView" pc="268439173" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="51" lineNum="28" parent="globals/MetronomeView" pc="268439176" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="51" lineNum="29" parent="globals/MetronomeView" pc="268439183" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="51" lineNum="30" parent="globals/MetronomeView" pc="268439199" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="51" lineNum="31" parent="globals/MetronomeView" pc="268439211" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="51" lineNum="33" parent="globals/MetronomeView" pc="268439223" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="51" lineNum="36" parent="globals/MetronomeView" pc="268439239" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="51" lineNum="42" parent="globals/MetronomeView" pc="268439308" symbol="onUpdate"/>
-        <entry filename="c:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\bin\\gen\\006-B4625-00\\source\\Rez.mcgen" id="52" lineNum="15" parent="globals/Rez/Layouts" pc="268439321" symbol="Glance"/>
-        <entry filename="c:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\bin\\gen\\006-B4625-00\\source\\Rez.mcgen" id="52" lineNum="16" parent="globals/Rez/Layouts" pc="268439332" symbol="Glance"/>
-        <entry filename="c:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\bin\\gen\\006-B4625-00\\source\\Rez.mcgen" id="52" lineNum="18" parent="globals/Rez/Layouts" pc="268439463" symbol="Glance"/>
-        <entry filename="c:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\bin\\gen\\006-B4625-00\\source\\Rez.mcgen" id="53" lineNum="21" parent="globals/Rez/Layouts" pc="268439473" symbol="MainLayout"/>
-        <entry filename="c:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\bin\\gen\\006-B4625-00\\source\\Rez.mcgen" id="53" lineNum="22" parent="globals/Rez/Layouts" pc="268439484" symbol="MainLayout"/>
-        <entry filename="c:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\bin\\gen\\006-B4625-00\\source\\Rez.mcgen" id="53" lineNum="24" parent="globals/Rez/Layouts" pc="268439493" symbol="MainLayout"/>
-        <entry filename="c:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\bin\\gen\\006-B4625-00\\source\\Rez.mcgen" id="53" lineNum="26" parent="globals/Rez/Layouts" pc="268439619" symbol="MainLayout"/>
-        <entry filename="c:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\bin\\gen\\006-B4625-00\\source\\Rez.mcgen" id="53" lineNum="28" parent="globals/Rez/Layouts" pc="268439831" symbol="MainLayout"/>
-        <entry filename="c:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\bin\\gen\\006-B4625-00\\source\\Rez.mcgen" id="53" lineNum="30" parent="globals/Rez/Layouts" pc="268440044" symbol="MainLayout"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="14" lineNum="6" parent="globals/MetronomeTapTempoView" pc="268435839" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="14" lineNum="10" parent="globals/MetronomeTapTempoView" pc="268435850" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="15" lineNum="5" parent="globals/MetronomeSettingsMenuDelegate" pc="268435860" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="16" lineNum="4" parent="globals/MetronomeView" pc="268435872" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="17" lineNum="97" parent="globals/MetronomeTapTempoDelegate" pc="268435884" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="18" lineNum="53" parent="globals/MetronomeDelegate" pc="268435896" symbol="onBack"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="18" lineNum="54" parent="globals/MetronomeDelegate" pc="268435898" symbol="onBack"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="18" lineNum="55" parent="globals/MetronomeDelegate" pc="268435913" symbol="onBack"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="19" lineNum="13" parent="globals/MetronomeDelegate" pc="268435915" symbol="onPlusBtn"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="19" lineNum="14" parent="globals/MetronomeDelegate" pc="268435917" symbol="onPlusBtn"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="19" lineNum="15" parent="globals/MetronomeDelegate" pc="268435938" symbol="onPlusBtn"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="20" lineNum="58" parent="globals/MetronomeDelegate" pc="268435940" symbol="onMenu"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="20" lineNum="59" parent="globals/MetronomeDelegate" pc="268435943" symbol="onMenu"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="20" lineNum="60" parent="globals/MetronomeDelegate" pc="268435956" symbol="onMenu"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="20" lineNum="61" parent="globals/MetronomeDelegate" pc="268435964" symbol="onMenu"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="20" lineNum="62" parent="globals/MetronomeDelegate" pc="268435989" symbol="onMenu"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="20" lineNum="63" parent="globals/MetronomeDelegate" pc="268436004" symbol="onMenu"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="20" lineNum="64" parent="globals/MetronomeDelegate" pc="268436054" symbol="onMenu"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="20" lineNum="65" parent="globals/MetronomeDelegate" pc="268436104" symbol="onMenu"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="20" lineNum="66" parent="globals/MetronomeDelegate" pc="268436154" symbol="onMenu"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="20" lineNum="67" parent="globals/MetronomeDelegate" pc="268436204" symbol="onMenu"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="20" lineNum="69" parent="globals/MetronomeDelegate" pc="268436248" symbol="onMenu"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="20" lineNum="70" parent="globals/MetronomeDelegate" pc="268436261" symbol="onMenu"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="20" lineNum="71" parent="globals/MetronomeDelegate" pc="268436296" symbol="onMenu"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="21" lineNum="18" parent="globals/MetronomeDelegate" pc="268436298" symbol="onMinusBtn"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="21" lineNum="19" parent="globals/MetronomeDelegate" pc="268436300" symbol="onMinusBtn"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="21" lineNum="20" parent="globals/MetronomeDelegate" pc="268436321" symbol="onMinusBtn"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="22" lineNum="36" parent="globals/MetronomeDelegate" pc="268436323" symbol="onSwipe"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="22" lineNum="37" parent="globals/MetronomeDelegate" pc="268436326" symbol="onSwipe"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="22" lineNum="38" parent="globals/MetronomeDelegate" pc="268436335" symbol="onSwipe"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="22" lineNum="39" parent="globals/MetronomeDelegate" pc="268436342" symbol="onSwipe"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="22" lineNum="41" parent="globals/MetronomeDelegate" pc="268436352" symbol="onSwipe"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="22" lineNum="42" parent="globals/MetronomeDelegate" pc="268436360" symbol="onSwipe"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="22" lineNum="43" parent="globals/MetronomeDelegate" pc="268436375" symbol="onSwipe"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="22" lineNum="45" parent="globals/MetronomeDelegate" pc="268436380" symbol="onSwipe"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="22" lineNum="46" parent="globals/MetronomeDelegate" pc="268436388" symbol="onSwipe"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="22" lineNum="47" parent="globals/MetronomeDelegate" pc="268436408" symbol="onSwipe"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="22" lineNum="48" parent="globals/MetronomeDelegate" pc="268436445" symbol="onSwipe"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="22" lineNum="50" parent="globals/MetronomeDelegate" pc="268436450" symbol="onSwipe"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="23" lineNum="8" parent="globals/MetronomeDelegate" pc="268436452" symbol="initialize"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="23" lineNum="9" parent="globals/MetronomeDelegate" pc="268436454" symbol="initialize"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="23" lineNum="10" parent="globals/MetronomeDelegate" pc="268436466" symbol="initialize"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="24" lineNum="23" parent="globals/MetronomeDelegate" pc="268436480" symbol="onKey"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="24" lineNum="24" parent="globals/MetronomeDelegate" pc="268436483" symbol="onKey"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="24" lineNum="25" parent="globals/MetronomeDelegate" pc="268436492" symbol="onKey"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="24" lineNum="26" parent="globals/MetronomeDelegate" pc="268436516" symbol="onKey"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="24" lineNum="27" parent="globals/MetronomeDelegate" pc="268436537" symbol="onKey"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="24" lineNum="29" parent="globals/MetronomeDelegate" pc="268436551" symbol="onKey"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="24" lineNum="30" parent="globals/MetronomeDelegate" pc="268436575" symbol="onKey"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="24" lineNum="31" parent="globals/MetronomeDelegate" pc="268436596" symbol="onKey"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeDelegate.mc" id="24" lineNum="33" parent="globals/MetronomeDelegate" pc="268436610" symbol="onKey"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="25" lineNum="116" parent="globals/MetronomeController" pc="268436612" symbol="saveBpm"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="25" lineNum="117" parent="globals/MetronomeController" pc="268436614" symbol="saveBpm"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="26" lineNum="82" parent="globals/MetronomeController" pc="268436638" symbol="updateBpm"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="26" lineNum="83" parent="globals/MetronomeController" pc="268436640" symbol="updateBpm"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="26" lineNum="84" parent="globals/MetronomeController" pc="268436645" symbol="updateBpm"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="26" lineNum="85" parent="globals/MetronomeController" pc="268436663" symbol="updateBpm"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="26" lineNum="89" parent="globals/MetronomeController" pc="268436687" symbol="updateBpm"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="26" lineNum="90" parent="globals/MetronomeController" pc="268436704" symbol="updateBpm"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="26" lineNum="93" parent="globals/MetronomeController" pc="268436725" symbol="updateBpm"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="27" lineNum="66" parent="globals/MetronomeController" pc="268436733" symbol="startBacklightTimer"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="27" lineNum="67" parent="globals/MetronomeController" pc="268436735" symbol="startBacklightTimer"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="27" lineNum="68" parent="globals/MetronomeController" pc="268436744" symbol="startBacklightTimer"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="27" lineNum="71" parent="globals/MetronomeController" pc="268436759" symbol="startBacklightTimer"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="27" lineNum="72" parent="globals/MetronomeController" pc="268436788" symbol="startBacklightTimer"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="28" lineNum="135" parent="globals/MetronomeController" pc="268436820" symbol="savePulseLength"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="28" lineNum="136" parent="globals/MetronomeController" pc="268436822" symbol="savePulseLength"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="28" lineNum="137" parent="globals/MetronomeController" pc="268436831" symbol="savePulseLength"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="29" lineNum="100" parent="globals/MetronomeController" pc="268436855" symbol="getVibeStrength"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="29" lineNum="101" parent="globals/MetronomeController" pc="268436857" symbol="getVibeStrength"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="30" lineNum="75" parent="globals/MetronomeController" pc="268436875" symbol="stopBacklightTimer"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="30" lineNum="76" parent="globals/MetronomeController" pc="268436877" symbol="stopBacklightTimer"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="30" lineNum="77" parent="globals/MetronomeController" pc="268436886" symbol="stopBacklightTimer"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="30" lineNum="78" parent="globals/MetronomeController" pc="268436898" symbol="stopBacklightTimer"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="31" lineNum="108" parent="globals/MetronomeController" pc="268436910" symbol="getBpmAdd"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="31" lineNum="109" parent="globals/MetronomeController" pc="268436912" symbol="getBpmAdd"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="32" lineNum="150" parent="globals/MetronomeController" pc="268436930" symbol="resetSettings"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="32" lineNum="151" parent="globals/MetronomeController" pc="268436932" symbol="resetSettings"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="32" lineNum="152" parent="globals/MetronomeController" pc="268436941" symbol="resetSettings"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="32" lineNum="153" parent="globals/MetronomeController" pc="268436948" symbol="resetSettings"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="32" lineNum="154" parent="globals/MetronomeController" pc="268436959" symbol="resetSettings"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="32" lineNum="155" parent="globals/MetronomeController" pc="268436970" symbol="resetSettings"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="32" lineNum="156" parent="globals/MetronomeController" pc="268436981" symbol="resetSettings"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="33" lineNum="140" parent="globals/MetronomeController" pc="268436993" symbol="saveBpmAdd"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="33" lineNum="141" parent="globals/MetronomeController" pc="268436995" symbol="saveBpmAdd"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="33" lineNum="142" parent="globals/MetronomeController" pc="268437004" symbol="saveBpmAdd"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="34" lineNum="112" parent="globals/MetronomeController" pc="268437028" symbol="getBeatsPerBar"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="34" lineNum="113" parent="globals/MetronomeController" pc="268437030" symbol="getBeatsPerBar"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="35" lineNum="122" parent="globals/MetronomeController" pc="268437042" symbol="setBpm"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="35" lineNum="123" parent="globals/MetronomeController" pc="268437044" symbol="setBpm"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="35" lineNum="123" parent="globals/MetronomeController" pc="268437052" symbol="setBpm"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="35" lineNum="124" parent="globals/MetronomeController" pc="268437059" symbol="setBpm"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="35" lineNum="124" parent="globals/MetronomeController" pc="268437068" symbol="setBpm"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="35" lineNum="125" parent="globals/MetronomeController" pc="268437076" symbol="setBpm"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="35" lineNum="126" parent="globals/MetronomeController" pc="268437085" symbol="setBpm"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="35" lineNum="127" parent="globals/MetronomeController" pc="268437092" symbol="setBpm"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="36" lineNum="96" parent="globals/MetronomeController" pc="268437100" symbol="getBpm"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="36" lineNum="97" parent="globals/MetronomeController" pc="268437102" symbol="getBpm"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="37" lineNum="30" parent="globals/MetronomeController" pc="268437114" symbol="onBeat"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="37" lineNum="31" parent="globals/MetronomeController" pc="268437117" symbol="onBeat"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="37" lineNum="31" parent="globals/MetronomeController" pc="268437133" symbol="onBeat"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="37" lineNum="33" parent="globals/MetronomeController" pc="268437137" symbol="onBeat"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="37" lineNum="36" parent="globals/MetronomeController" pc="268437158" symbol="onBeat"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="37" lineNum="37" parent="globals/MetronomeController" pc="268437186" symbol="onBeat"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="37" lineNum="39" parent="globals/MetronomeController" pc="268437214" symbol="onBeat"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="38" lineNum="62" parent="globals/MetronomeController" pc="268437261" symbol="turnOffBacklight"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="38" lineNum="63" parent="globals/MetronomeController" pc="268437263" symbol="turnOffBacklight"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="39" lineNum="104" parent="globals/MetronomeController" pc="268437278" symbol="getPulseLength"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="39" lineNum="105" parent="globals/MetronomeController" pc="268437280" symbol="getPulseLength"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="40" lineNum="54" parent="globals/MetronomeController" pc="268437298" symbol="stopMetronome"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="40" lineNum="55" parent="globals/MetronomeController" pc="268437300" symbol="stopMetronome"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="40" lineNum="56" parent="globals/MetronomeController" pc="268437309" symbol="stopMetronome"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="40" lineNum="57" parent="globals/MetronomeController" pc="268437321" symbol="stopMetronome"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="40" lineNum="59" parent="globals/MetronomeController" pc="268437332" symbol="stopMetronome"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="41" lineNum="159" parent="globals/MetronomeController" pc="268437340" symbol="&lt;globals/MetronomeController/&lt;&gt;updateInterval&gt;"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="41" lineNum="160" parent="globals/MetronomeController" pc="268437342" symbol="&lt;globals/MetronomeController/&lt;&gt;updateInterval&gt;"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="42" lineNum="42" parent="globals/MetronomeController" pc="268437367" symbol="startMetronome"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="42" lineNum="43" parent="globals/MetronomeController" pc="268437369" symbol="startMetronome"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="42" lineNum="44" parent="globals/MetronomeController" pc="268437376" symbol="startMetronome"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="42" lineNum="45" parent="globals/MetronomeController" pc="268437385" symbol="startMetronome"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="42" lineNum="48" parent="globals/MetronomeController" pc="268437400" symbol="startMetronome"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="42" lineNum="49" parent="globals/MetronomeController" pc="268437429" symbol="startMetronome"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="42" lineNum="50" parent="globals/MetronomeController" pc="268437438" symbol="startMetronome"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="42" lineNum="51" parent="globals/MetronomeController" pc="268437471" symbol="startMetronome"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="43" lineNum="145" parent="globals/MetronomeController" pc="268437479" symbol="saveBeatsPerBar"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="43" lineNum="146" parent="globals/MetronomeController" pc="268437481" symbol="saveBeatsPerBar"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="43" lineNum="147" parent="globals/MetronomeController" pc="268437490" symbol="saveBeatsPerBar"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="44" lineNum="130" parent="globals/MetronomeController" pc="268437514" symbol="saveVibeStrength"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="44" lineNum="131" parent="globals/MetronomeController" pc="268437516" symbol="saveVibeStrength"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="44" lineNum="132" parent="globals/MetronomeController" pc="268437525" symbol="saveVibeStrength"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="45" lineNum="16" parent="globals/MetronomeController" pc="268437549" symbol="initialize"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="45" lineNum="17" parent="globals/MetronomeController" pc="268437552" symbol="initialize"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="45" lineNum="18" parent="globals/MetronomeController" pc="268437571" symbol="initialize"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="45" lineNum="19" parent="globals/MetronomeController" pc="268437590" symbol="initialize"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="45" lineNum="20" parent="globals/MetronomeController" pc="268437609" symbol="initialize"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="45" lineNum="21" parent="globals/MetronomeController" pc="268437628" symbol="initialize"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="45" lineNum="23" parent="globals/MetronomeController" pc="268437647" symbol="initialize"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="45" lineNum="24" parent="globals/MetronomeController" pc="268437667" symbol="initialize"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="45" lineNum="25" parent="globals/MetronomeController" pc="268437687" symbol="initialize"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="45" lineNum="26" parent="globals/MetronomeController" pc="268437707" symbol="initialize"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeController.mc" id="45" lineNum="27" parent="globals/MetronomeController" pc="268437727" symbol="initialize"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="46" lineNum="25" parent="globals/MetronomeTapTempoView" pc="268437748" symbol="onLayout"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="46" lineNum="26" parent="globals/MetronomeTapTempoView" pc="268437750" symbol="onLayout"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="47" lineNum="73" parent="globals/MetronomeTapTempoView" pc="268437784" symbol="&lt;globals/MetronomeTapTempoView/&lt;&gt;updateLabels&gt;"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="47" lineNum="74" parent="globals/MetronomeTapTempoView" pc="268437787" symbol="&lt;globals/MetronomeTapTempoView/&lt;&gt;updateLabels&gt;"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="47" lineNum="75" parent="globals/MetronomeTapTempoView" pc="268437802" symbol="&lt;globals/MetronomeTapTempoView/&lt;&gt;updateLabels&gt;"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="47" lineNum="76" parent="globals/MetronomeTapTempoView" pc="268437808" symbol="&lt;globals/MetronomeTapTempoView/&lt;&gt;updateLabels&gt;"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="47" lineNum="79" parent="globals/MetronomeTapTempoView" pc="268437844" symbol="&lt;globals/MetronomeTapTempoView/&lt;&gt;updateLabels&gt;"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="47" lineNum="82" parent="globals/MetronomeTapTempoView" pc="268437860" symbol="&lt;globals/MetronomeTapTempoView/&lt;&gt;updateLabels&gt;"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="47" lineNum="83" parent="globals/MetronomeTapTempoView" pc="268437875" symbol="&lt;globals/MetronomeTapTempoView/&lt;&gt;updateLabels&gt;"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="47" lineNum="85" parent="globals/MetronomeTapTempoView" pc="268437881" symbol="&lt;globals/MetronomeTapTempoView/&lt;&gt;updateLabels&gt;"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="47" lineNum="86" parent="globals/MetronomeTapTempoView" pc="268437897" symbol="&lt;globals/MetronomeTapTempoView/&lt;&gt;updateLabels&gt;"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="47" lineNum="87" parent="globals/MetronomeTapTempoView" pc="268437907" symbol="&lt;globals/MetronomeTapTempoView/&lt;&gt;updateLabels&gt;"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="47" lineNum="88" parent="globals/MetronomeTapTempoView" pc="268437924" symbol="&lt;globals/MetronomeTapTempoView/&lt;&gt;updateLabels&gt;"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="47" lineNum="90" parent="globals/MetronomeTapTempoView" pc="268437934" symbol="&lt;globals/MetronomeTapTempoView/&lt;&gt;updateLabels&gt;"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="47" lineNum="92" parent="globals/MetronomeTapTempoView" pc="268437959" symbol="&lt;globals/MetronomeTapTempoView/&lt;&gt;updateLabels&gt;"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="48" lineNum="29" parent="globals/MetronomeTapTempoView" pc="268437976" symbol="recordTap"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="48" lineNum="30" parent="globals/MetronomeTapTempoView" pc="268437979" symbol="recordTap"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="48" lineNum="33" parent="globals/MetronomeTapTempoView" pc="268437991" symbol="recordTap"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="48" lineNum="34" parent="globals/MetronomeTapTempoView" pc="268438004" symbol="recordTap"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="48" lineNum="35" parent="globals/MetronomeTapTempoView" pc="268438032" symbol="recordTap"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="48" lineNum="36" parent="globals/MetronomeTapTempoView" pc="268438041" symbol="recordTap"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="48" lineNum="39" parent="globals/MetronomeTapTempoView" pc="268438052" symbol="recordTap"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="48" lineNum="42" parent="globals/MetronomeTapTempoView" pc="268438068" symbol="recordTap"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="48" lineNum="43" parent="globals/MetronomeTapTempoView" pc="268438085" symbol="recordTap"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="48" lineNum="47" parent="globals/MetronomeTapTempoView" pc="268438133" symbol="recordTap"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="48" lineNum="48" parent="globals/MetronomeTapTempoView" pc="268438150" symbol="recordTap"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="48" lineNum="49" parent="globals/MetronomeTapTempoView" pc="268438180" symbol="recordTap"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="48" lineNum="50" parent="globals/MetronomeTapTempoView" pc="268438196" symbol="recordTap"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="48" lineNum="51" parent="globals/MetronomeTapTempoView" pc="268438208" symbol="recordTap"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="48" lineNum="52" parent="globals/MetronomeTapTempoView" pc="268438215" symbol="recordTap"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="48" lineNum="53" parent="globals/MetronomeTapTempoView" pc="268438231" symbol="recordTap"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="48" lineNum="53" parent="globals/MetronomeTapTempoView" pc="268438239" symbol="recordTap"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="48" lineNum="54" parent="globals/MetronomeTapTempoView" pc="268438246" symbol="recordTap"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="48" lineNum="54" parent="globals/MetronomeTapTempoView" pc="268438255" symbol="recordTap"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="48" lineNum="55" parent="globals/MetronomeTapTempoView" pc="268438263" symbol="recordTap"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="49" lineNum="21" parent="globals/MetronomeTapTempoView" pc="268438279" symbol="initialize"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="49" lineNum="22" parent="globals/MetronomeTapTempoView" pc="268438281" symbol="initialize"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="50" lineNum="68" parent="globals/MetronomeTapTempoView" pc="268438294" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="50" lineNum="69" parent="globals/MetronomeTapTempoView" pc="268438296" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="50" lineNum="70" parent="globals/MetronomeTapTempoView" pc="268438303" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="51" lineNum="62" parent="globals/MetronomeTapTempoView" pc="268438320" symbol="applyTempo"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="51" lineNum="63" parent="globals/MetronomeTapTempoView" pc="268438322" symbol="applyTempo"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="51" lineNum="64" parent="globals/MetronomeTapTempoView" pc="268438331" symbol="applyTempo"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="52" lineNum="119" parent="globals/MetronomeSettingsMenuDelegate" pc="268438361" symbol="onBack"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="52" lineNum="120" parent="globals/MetronomeSettingsMenuDelegate" pc="268438363" symbol="onBack"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="53" lineNum="9" parent="globals/MetronomeSettingsMenuDelegate" pc="268438379" symbol="initialize"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="53" lineNum="10" parent="globals/MetronomeSettingsMenuDelegate" pc="268438381" symbol="initialize"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="53" lineNum="11" parent="globals/MetronomeSettingsMenuDelegate" pc="268438393" symbol="initialize"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="14" parent="globals/MetronomeSettingsMenuDelegate" pc="268438407" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="15" parent="globals/MetronomeSettingsMenuDelegate" pc="268438410" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="16" parent="globals/MetronomeSettingsMenuDelegate" pc="268438419" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="17" parent="globals/MetronomeSettingsMenuDelegate" pc="268438432" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="18" parent="globals/MetronomeSettingsMenuDelegate" pc="268438443" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="19" parent="globals/MetronomeSettingsMenuDelegate" pc="268438468" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="20" parent="globals/MetronomeSettingsMenuDelegate" pc="268438483" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="21" parent="globals/MetronomeSettingsMenuDelegate" pc="268438495" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="23" parent="globals/MetronomeSettingsMenuDelegate" pc="268438551" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="25" parent="globals/MetronomeSettingsMenuDelegate" pc="268438589" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="26" parent="globals/MetronomeSettingsMenuDelegate" pc="268438600" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="27" parent="globals/MetronomeSettingsMenuDelegate" pc="268438625" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="28" parent="globals/MetronomeSettingsMenuDelegate" pc="268438640" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="29" parent="globals/MetronomeSettingsMenuDelegate" pc="268438684" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="30" parent="globals/MetronomeSettingsMenuDelegate" pc="268438728" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="32" parent="globals/MetronomeSettingsMenuDelegate" pc="268438766" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="33" parent="globals/MetronomeSettingsMenuDelegate" pc="268438777" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="34" parent="globals/MetronomeSettingsMenuDelegate" pc="268438802" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="35" parent="globals/MetronomeSettingsMenuDelegate" pc="268438817" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="36" parent="globals/MetronomeSettingsMenuDelegate" pc="268438861" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="37" parent="globals/MetronomeSettingsMenuDelegate" pc="268438905" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="38" parent="globals/MetronomeSettingsMenuDelegate" pc="268438949" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="40" parent="globals/MetronomeSettingsMenuDelegate" pc="268438987" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="41" parent="globals/MetronomeSettingsMenuDelegate" pc="268438998" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="42" parent="globals/MetronomeSettingsMenuDelegate" pc="268439023" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="43" parent="globals/MetronomeSettingsMenuDelegate" pc="268439038" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="44" parent="globals/MetronomeSettingsMenuDelegate" pc="268439082" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="45" parent="globals/MetronomeSettingsMenuDelegate" pc="268439126" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="46" parent="globals/MetronomeSettingsMenuDelegate" pc="268439170" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="48" parent="globals/MetronomeSettingsMenuDelegate" pc="268439208" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="49" parent="globals/MetronomeSettingsMenuDelegate" pc="268439219" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="50" parent="globals/MetronomeSettingsMenuDelegate" pc="268439227" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="55" parent="globals/MetronomeSettingsMenuDelegate" pc="268439245" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="56" parent="globals/MetronomeSettingsMenuDelegate" pc="268439248" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="58" parent="globals/MetronomeSettingsMenuDelegate" pc="268439251" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="59" parent="globals/MetronomeSettingsMenuDelegate" pc="268439262" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="61" parent="globals/MetronomeSettingsMenuDelegate" pc="268439277" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="62" parent="globals/MetronomeSettingsMenuDelegate" pc="268439288" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="64" parent="globals/MetronomeSettingsMenuDelegate" pc="268439303" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="65" parent="globals/MetronomeSettingsMenuDelegate" pc="268439314" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="67" parent="globals/MetronomeSettingsMenuDelegate" pc="268439329" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="68" parent="globals/MetronomeSettingsMenuDelegate" pc="268439340" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="70" parent="globals/MetronomeSettingsMenuDelegate" pc="268439355" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="71" parent="globals/MetronomeSettingsMenuDelegate" pc="268439366" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="73" parent="globals/MetronomeSettingsMenuDelegate" pc="268439381" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="74" parent="globals/MetronomeSettingsMenuDelegate" pc="268439392" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="76" parent="globals/MetronomeSettingsMenuDelegate" pc="268439407" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="77" parent="globals/MetronomeSettingsMenuDelegate" pc="268439418" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="79" parent="globals/MetronomeSettingsMenuDelegate" pc="268439433" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="80" parent="globals/MetronomeSettingsMenuDelegate" pc="268439444" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="82" parent="globals/MetronomeSettingsMenuDelegate" pc="268439459" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="83" parent="globals/MetronomeSettingsMenuDelegate" pc="268439470" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="86" parent="globals/MetronomeSettingsMenuDelegate" pc="268439496" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="87" parent="globals/MetronomeSettingsMenuDelegate" pc="268439529" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="88" parent="globals/MetronomeSettingsMenuDelegate" pc="268439536" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="90" parent="globals/MetronomeSettingsMenuDelegate" pc="268439548" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="91" parent="globals/MetronomeSettingsMenuDelegate" pc="268439581" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="92" parent="globals/MetronomeSettingsMenuDelegate" pc="268439588" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="94" parent="globals/MetronomeSettingsMenuDelegate" pc="268439600" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="95" parent="globals/MetronomeSettingsMenuDelegate" pc="268439622" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="96" parent="globals/MetronomeSettingsMenuDelegate" pc="268439629" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="98" parent="globals/MetronomeSettingsMenuDelegate" pc="268439641" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="99" parent="globals/MetronomeSettingsMenuDelegate" pc="268439652" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="100" parent="globals/MetronomeSettingsMenuDelegate" pc="268439659" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="103" parent="globals/MetronomeSettingsMenuDelegate" pc="268439671" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="105" parent="globals/MetronomeSettingsMenuDelegate" pc="268439686" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="106" parent="globals/MetronomeSettingsMenuDelegate" pc="268439698" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="107" parent="globals/MetronomeSettingsMenuDelegate" pc="268439710" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="108" parent="globals/MetronomeSettingsMenuDelegate" pc="268439724" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="109" parent="globals/MetronomeSettingsMenuDelegate" pc="268439737" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="110" parent="globals/MetronomeSettingsMenuDelegate" pc="268439751" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="111" parent="globals/MetronomeSettingsMenuDelegate" pc="268439757" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeMenuDelegate.mc" id="54" lineNum="114" parent="globals/MetronomeSettingsMenuDelegate" pc="268439776" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="55" lineNum="21" parent="globals/MetronomeView" pc="268439791" symbol="onShow"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="55" lineNum="22" parent="globals/MetronomeView" pc="268439793" symbol="onShow"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="56" lineNum="14" parent="globals/MetronomeView" pc="268439812" symbol="onLayout"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="56" lineNum="15" parent="globals/MetronomeView" pc="268439814" symbol="onLayout"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="57" lineNum="52" parent="globals/MetronomeView" pc="268439848" symbol="&lt;globals/MetronomeView/&lt;&gt;updateBpmLabel&gt;"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="57" lineNum="53" parent="globals/MetronomeView" pc="268439851" symbol="&lt;globals/MetronomeView/&lt;&gt;updateBpmLabel&gt;"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="57" lineNum="54" parent="globals/MetronomeView" pc="268439866" symbol="&lt;globals/MetronomeView/&lt;&gt;updateBpmLabel&gt;"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="57" lineNum="55" parent="globals/MetronomeView" pc="268439872" symbol="&lt;globals/MetronomeView/&lt;&gt;updateBpmLabel&gt;"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="58" lineNum="8" parent="globals/MetronomeView" pc="268439910" symbol="initialize"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="58" lineNum="9" parent="globals/MetronomeView" pc="268439912" symbol="initialize"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="58" lineNum="10" parent="globals/MetronomeView" pc="268439924" symbol="initialize"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="59" lineNum="48" parent="globals/MetronomeView" pc="268439938" symbol="onHide"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="59" lineNum="49" parent="globals/MetronomeView" pc="268439940" symbol="onHide"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="60" lineNum="26" parent="globals/MetronomeView" pc="268439959" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="60" lineNum="28" parent="globals/MetronomeView" pc="268439962" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="60" lineNum="29" parent="globals/MetronomeView" pc="268439969" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="60" lineNum="30" parent="globals/MetronomeView" pc="268439985" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="60" lineNum="31" parent="globals/MetronomeView" pc="268439997" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="60" lineNum="33" parent="globals/MetronomeView" pc="268440009" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="60" lineNum="36" parent="globals/MetronomeView" pc="268440025" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeView.mc" id="60" lineNum="42" parent="globals/MetronomeView" pc="268440094" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="61" lineNum="120" parent="globals/MetronomeTapTempoDelegate" pc="268440107" symbol="onBack"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="61" lineNum="121" parent="globals/MetronomeTapTempoDelegate" pc="268440109" symbol="onBack"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="61" lineNum="122" parent="globals/MetronomeTapTempoDelegate" pc="268440121" symbol="onBack"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="61" lineNum="123" parent="globals/MetronomeTapTempoDelegate" pc="268440136" symbol="onBack"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="62" lineNum="126" parent="globals/MetronomeTapTempoDelegate" pc="268440138" symbol="onSwipe"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="62" lineNum="127" parent="globals/MetronomeTapTempoDelegate" pc="268440140" symbol="onSwipe"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="62" lineNum="128" parent="globals/MetronomeTapTempoDelegate" pc="268440153" symbol="onSwipe"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="62" lineNum="129" parent="globals/MetronomeTapTempoDelegate" pc="268440165" symbol="onSwipe"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="62" lineNum="131" parent="globals/MetronomeTapTempoDelegate" pc="268440183" symbol="onSwipe"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="63" lineNum="101" parent="globals/MetronomeTapTempoDelegate" pc="268440185" symbol="initialize"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="63" lineNum="102" parent="globals/MetronomeTapTempoDelegate" pc="268440187" symbol="initialize"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="63" lineNum="103" parent="globals/MetronomeTapTempoDelegate" pc="268440199" symbol="initialize"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="64" lineNum="107" parent="globals/MetronomeTapTempoDelegate" pc="268440209" symbol="onTap"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="64" lineNum="108" parent="globals/MetronomeTapTempoDelegate" pc="268440211" symbol="onTap"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="64" lineNum="109" parent="globals/MetronomeTapTempoDelegate" pc="268440223" symbol="onTap"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="64" lineNum="110" parent="globals/MetronomeTapTempoDelegate" pc="268440234" symbol="onTap"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="65" lineNum="114" parent="globals/MetronomeTapTempoDelegate" pc="268440236" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="65" lineNum="115" parent="globals/MetronomeTapTempoDelegate" pc="268440238" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="65" lineNum="116" parent="globals/MetronomeTapTempoDelegate" pc="268440250" symbol="onSelect"/>
+        <entry filename="C:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\source\\MetronomeTapTempoView.mc" id="65" lineNum="117" parent="globals/MetronomeTapTempoDelegate" pc="268440261" symbol="onSelect"/>
+        <entry filename="c:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\bin\\gen\\006-B4625-00\\source\\Rez.mcgen" id="66" lineNum="33" parent="globals/Rez/Layouts" pc="268440263" symbol="TapTempoLayout"/>
+        <entry filename="c:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\bin\\gen\\006-B4625-00\\source\\Rez.mcgen" id="66" lineNum="34" parent="globals/Rez/Layouts" pc="268440274" symbol="TapTempoLayout"/>
+        <entry filename="c:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\bin\\gen\\006-B4625-00\\source\\Rez.mcgen" id="66" lineNum="36" parent="globals/Rez/Layouts" pc="268440283" symbol="TapTempoLayout"/>
+        <entry filename="c:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\bin\\gen\\006-B4625-00\\source\\Rez.mcgen" id="66" lineNum="38" parent="globals/Rez/Layouts" pc="268440292" symbol="TapTempoLayout"/>
+        <entry filename="c:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\bin\\gen\\006-B4625-00\\source\\Rez.mcgen" id="66" lineNum="40" parent="globals/Rez/Layouts" pc="268440401" symbol="TapTempoLayout"/>
+        <entry filename="c:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\bin\\gen\\006-B4625-00\\source\\Rez.mcgen" id="66" lineNum="42" parent="globals/Rez/Layouts" pc="268440522" symbol="TapTempoLayout"/>
+        <entry filename="c:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\bin\\gen\\006-B4625-00\\source\\Rez.mcgen" id="66" lineNum="44" parent="globals/Rez/Layouts" pc="268440631" symbol="TapTempoLayout"/>
+        <entry filename="c:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\bin\\gen\\006-B4625-00\\source\\Rez.mcgen" id="67" lineNum="15" parent="globals/Rez/Layouts" pc="268440651" symbol="Glance"/>
+        <entry filename="c:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\bin\\gen\\006-B4625-00\\source\\Rez.mcgen" id="67" lineNum="16" parent="globals/Rez/Layouts" pc="268440662" symbol="Glance"/>
+        <entry filename="c:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\bin\\gen\\006-B4625-00\\source\\Rez.mcgen" id="67" lineNum="18" parent="globals/Rez/Layouts" pc="268440793" symbol="Glance"/>
+        <entry filename="c:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\bin\\gen\\006-B4625-00\\source\\Rez.mcgen" id="68" lineNum="21" parent="globals/Rez/Layouts" pc="268440803" symbol="MainLayout"/>
+        <entry filename="c:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\bin\\gen\\006-B4625-00\\source\\Rez.mcgen" id="68" lineNum="22" parent="globals/Rez/Layouts" pc="268440814" symbol="MainLayout"/>
+        <entry filename="c:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\bin\\gen\\006-B4625-00\\source\\Rez.mcgen" id="68" lineNum="24" parent="globals/Rez/Layouts" pc="268440823" symbol="MainLayout"/>
+        <entry filename="c:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\bin\\gen\\006-B4625-00\\source\\Rez.mcgen" id="68" lineNum="26" parent="globals/Rez/Layouts" pc="268440949" symbol="MainLayout"/>
+        <entry filename="c:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\bin\\gen\\006-B4625-00\\source\\Rez.mcgen" id="68" lineNum="28" parent="globals/Rez/Layouts" pc="268441161" symbol="MainLayout"/>
+        <entry filename="c:\\Users\\myles\\Code\\ConnectIQ\\garmin-metronome\\bin\\gen\\006-B4625-00\\source\\Rez.mcgen" id="68" lineNum="30" parent="globals/Rez/Layouts" pc="268441374" symbol="MainLayout"/>
     </pcToLineNum>
     <symbolTable>
         <entry id="8388639" module="true" symbol="Graphics"/>
         <entry field="true" id="8389346" symbol="text"/>
-        <entry id="67" symbol="pulseThree"/>
-        <entry id="38" method="true" symbol="savePulseLength"/>
-        <entry id="42" method="true" symbol="stopBacklightTimer"/>
+        <entry id="80" symbol="pulseThree"/>
+        <entry id="40" method="true" symbol="savePulseLength"/>
+        <entry id="45" method="true" symbol="stopBacklightTimer"/>
         <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
-        <entry id="58" symbol="one"/>
-        <entry field="true" id="23" symbol="bpm"/>
-        <entry id="54" method="true" symbol="MainLayout"/>
-        <entry id="29" method="true" symbol="getPulseLength"/>
-        <entry id="28" method="true" symbol="getBpmAdd"/>
-        <entry id="60" symbol="three"/>
-        <entry id="46" method="true" symbol="&lt;globals/MetronomeController/&lt;&gt;updateInterval&gt;"/>
-        <entry field="true" id="50" symbol="AppIcon"/>
-        <entry id="18" method="true" symbol="onMinusBtn"/>
+        <entry id="71" symbol="one"/>
+        <entry field="true" id="25" symbol="bpm"/>
+        <entry id="63" method="true" symbol="MainLayout"/>
+        <entry id="31" method="true" symbol="getPulseLength"/>
+        <entry id="54" method="true" symbol="recordTap"/>
+        <entry id="30" method="true" symbol="getBpmAdd"/>
+        <entry id="13" object="true" symbol="MetronomeTapTempoDelegate"/>
+        <entry id="73" symbol="three"/>
+        <entry id="49" method="true" symbol="&lt;globals/MetronomeController/&lt;&gt;updateInterval&gt;"/>
+        <entry field="true" id="59" symbol="AppIcon"/>
+        <entry id="20" method="true" symbol="onMinusBtn"/>
         <entry field="true" id="8389103" symbol="behavior"/>
         <entry field="true" id="8388611" module="true" symbol="Toybox"/>
         <entry id="10" object="true" symbol="MetronomeDelegate"/>
-        <entry id="35" method="true" symbol="saveBeatsPerBar"/>
-        <entry id="45" method="true" symbol="updateBpm"/>
-        <entry id="59" symbol="two"/>
+        <entry id="37" method="true" symbol="saveBeatsPerBar"/>
+        <entry id="48" method="true" symbol="updateBpm"/>
+        <entry id="72" symbol="two"/>
         <entry id="8392382" method="true" symbol="reset"/>
-        <entry field="true" id="17" symbol="app"/>
-        <entry id="70" symbol="vibeThree"/>
-        <entry id="27" method="true" symbol="getBpm"/>
-        <entry field="true" id="55" symbol="AppName"/>
-        <entry id="26" method="true" symbol="getBeatsPerBar"/>
-        <entry id="34" method="true" symbol="resetSettings"/>
+        <entry field="true" id="19" symbol="app"/>
+        <entry id="83" symbol="vibeThree"/>
+        <entry field="true" id="70" symbol="tapTempoTitle"/>
+        <entry id="29" method="true" symbol="getBpm"/>
+        <entry field="true" id="65" symbol="AppName"/>
+        <entry id="28" method="true" symbol="getBeatsPerBar"/>
+        <entry id="36" method="true" symbol="resetSettings"/>
         <entry id="6" module="true" symbol="globals/Rez/Strings"/>
         <entry id="8389080" method="true" symbol="onMenu"/>
         <entry field="true" id="8389898" symbol="stateHighlighted"/>
         <entry id="8389345" symbol="rezId"/>
-        <entry id="65" symbol="pulseOne"/>
-        <entry id="62" symbol="five"/>
+        <entry id="78" symbol="pulseOne"/>
+        <entry id="75" symbol="five"/>
         <entry id="8388648" module="true" symbol="WatchUi"/>
         <entry id="8389081" method="true" symbol="onBack"/>
+        <entry id="56" method="true" symbol="&lt;globals/MetronomeTapTempoView/&lt;&gt;updateLabels&gt;"/>
         <entry id="3" module="true" symbol="globals/Rez"/>
-        <entry field="true" id="57" symbol="prompt"/>
-        <entry field="true" id="16" symbol="settingsMenu"/>
-        <entry field="true" id="31" symbol="interval"/>
-        <entry field="true" id="56" symbol="bpmLabel"/>
+        <entry field="true" id="67" symbol="prompt"/>
+        <entry field="true" id="18" symbol="settingsMenu"/>
+        <entry field="true" id="33" symbol="interval"/>
+        <entry field="true" id="66" symbol="bpmLabel"/>
         <entry id="8389124" method="true" symbol="onUpdate"/>
         <entry field="true" id="8389065" symbol="locY"/>
         <entry field="true" id="8389064" symbol="locX"/>
-        <entry id="61" symbol="four"/>
-        <entry id="68" symbol="vibeOne"/>
-        <entry id="19" method="true" symbol="onPlusBtn"/>
+        <entry id="74" symbol="four"/>
+        <entry id="81" symbol="vibeOne"/>
+        <entry id="21" method="true" symbol="onPlusBtn"/>
         <entry field="true" id="8389899" symbol="stateSelected"/>
-        <entry field="true" id="52" symbol="PlusBtn"/>
+        <entry field="true" id="61" symbol="PlusBtn"/>
         <entry id="8388771" module="true" object="true" symbol="Drawables"/>
         <entry id="8389348" symbol="font"/>
         <entry field="true" id="8389067" symbol="height"/>
         <entry id="8389275" method="true" symbol="getApp"/>
         <entry id="5" module="true" symbol="globals/Rez/Layouts"/>
         <entry field="true" id="8389066" symbol="width"/>
-        <entry id="53" method="true" symbol="Glance"/>
+        <entry id="62" method="true" symbol="Glance"/>
+        <entry id="64" method="true" symbol="TapTempoLayout"/>
         <entry id="8389122" method="true" symbol="onLayout"/>
-        <entry field="true" id="47" symbol="vibeStrength"/>
+        <entry field="true" id="50" symbol="vibeStrength"/>
         <entry field="true" id="8389063" symbol="identifier"/>
         <entry id="8389349" symbol="justification"/>
-        <entry id="66" symbol="pulseTwo"/>
-        <entry id="43" method="true" symbol="stopMetronome"/>
-        <entry id="41" method="true" symbol="startMetronome"/>
+        <entry id="79" symbol="pulseTwo"/>
+        <entry id="8389098" method="true" symbol="onTap"/>
+        <entry id="46" method="true" symbol="stopMetronome"/>
+        <entry id="44" method="true" symbol="startMetronome"/>
         <entry id="8388987" method="true" symbol="vibrate"/>
-        <entry id="15" method="true" symbol="getController"/>
+        <entry id="17" method="true" symbol="getController"/>
         <entry id="12" object="true" symbol="MetronomeSettingsMenuDelegate"/>
-        <entry id="69" symbol="vibeTwo"/>
+        <entry id="82" symbol="vibeTwo"/>
         <entry id="4" module="true" symbol="globals/Rez/Drawables"/>
         <entry id="2" module="true" symbol="globals/MetronomeAppCommon"/>
         <entry id="9" object="true" symbol="MetronomeController"/>
+        <entry field="true" id="69" symbol="tapTempoHintStart"/>
         <entry id="8388644" module="true" symbol="System"/>
         <entry field="true" id="8389897" symbol="stateDefault"/>
         <entry id="8389619" method="true" symbol="onSelect"/>
         <entry id="8388769" module="true" object="true" symbol="Rez"/>
-        <entry id="44" method="true" symbol="turnOffBacklight"/>
+        <entry id="47" method="true" symbol="turnOffBacklight"/>
         <entry id="8388640" module="true" symbol="Lang"/>
-        <entry id="32" method="true" symbol="onBeat"/>
+        <entry field="true" id="55" symbol="taps"/>
+        <entry id="34" method="true" symbol="onBeat"/>
         <entry id="8388610" symbol="statics"/>
         <entry id="8389123" method="true" symbol="onShow"/>
-        <entry field="true" id="25" symbol="currentBeat"/>
-        <entry id="37" method="true" symbol="saveBpmAdd"/>
-        <entry id="63" symbol="bpmOne"/>
+        <entry field="true" id="27" symbol="currentBeat"/>
+        <entry id="39" method="true" symbol="saveBpmAdd"/>
+        <entry id="76" symbol="bpmOne"/>
         <entry id="8389350" module="true" symbol="globals"/>
-        <entry id="36" method="true" symbol="saveBpm"/>
-        <entry field="true" id="33" symbol="pulseLength"/>
+        <entry id="38" method="true" symbol="saveBpm"/>
+        <entry field="true" id="35" symbol="pulseLength"/>
         <entry id="8388770" module="true" object="true" symbol="Strings"/>
+        <entry field="true" id="68" symbol="tapTempoBpmDefault"/>
         <entry id="8388702" method="true" symbol="initialize"/>
         <entry id="8389279" method="true" symbol="onStart"/>
-        <entry id="40" method="true" symbol="startBacklightTimer"/>
+        <entry field="true" id="58" symbol="view"/>
+        <entry id="43" method="true" symbol="startBacklightTimer"/>
+        <entry field="true" id="53" symbol="calculatedBpm"/>
         <entry id="8389280" method="true" symbol="getInitialView"/>
         <entry id="8389281" method="true" symbol="onStop"/>
+        <entry id="42" method="true" symbol="setBpm"/>
         <entry id="8389097" method="true" symbol="onKey"/>
-        <entry id="49" method="true" symbol="&lt;globals/MetronomeView/&lt;&gt;updateBpmLabel&gt;"/>
-        <entry field="true" id="21" symbol="beatTimer"/>
+        <entry id="57" method="true" symbol="&lt;globals/MetronomeView/&lt;&gt;updateBpmLabel&gt;"/>
+        <entry field="true" id="23" symbol="beatTimer"/>
         <entry field="true" id="8389900" symbol="stateDisabled"/>
-        <entry id="48" module="true" symbol="Layouts"/>
-        <entry id="64" symbol="bpmTwo"/>
+        <entry id="14" object="true" symbol="MetronomeTapTempoView"/>
+        <entry id="51" module="true" symbol="Layouts"/>
+        <entry id="52" method="true" symbol="applyTempo"/>
+        <entry id="77" symbol="bpmTwo"/>
         <entry id="7" object="true" symbol="MetronomeApp"/>
-        <entry id="30" method="true" symbol="getVibeStrength"/>
-        <entry field="true" id="22" symbol="beatsPerBar"/>
-        <entry field="true" id="51" symbol="MinusBtn"/>
+        <entry id="32" method="true" symbol="getVibeStrength"/>
+        <entry field="true" id="24" symbol="beatsPerBar"/>
+        <entry field="true" id="60" symbol="MinusBtn"/>
         <entry id="8391457" method="true" symbol="getGlanceView"/>
         <entry id="8389125" method="true" symbol="onHide"/>
-        <entry field="true" id="14" symbol="controller"/>
-        <entry id="39" method="true" symbol="saveVibeStrength"/>
+        <entry field="true" id="16" symbol="controller"/>
+        <entry id="41" method="true" symbol="saveVibeStrength"/>
         <entry id="8" module="true" symbol="MetronomeAppCommon"/>
-        <entry field="true" id="24" symbol="bpmAdd"/>
-        <entry id="13" object="true" symbol="MetronomeView"/>
+        <entry field="true" id="26" symbol="bpmAdd"/>
+        <entry id="15" object="true" symbol="MetronomeView"/>
         <entry id="8388635" module="true" symbol="Application"/>
-        <entry field="true" id="20" symbol="backlightTimer"/>
+        <entry field="true" id="22" symbol="backlightTimer"/>
         <entry id="11" object="true" symbol="MetronomeGlanceView"/>
         <entry id="8389101" method="true" symbol="onSwipe"/>
     </symbolTable>
@@ -385,52 +485,78 @@
         <entry endPc="268435601" name="bpm" stackId="2" startPc="268435502"/>
         <entry endPc="268435601" name="text" stackId="3" startPc="268435502"/>
         <entry arg="true" endPc="268435785" name="state" stackId="1" startPc="268435747"/>
-        <entry endPc="268436264" name="ctrl" stackId="1" startPc="268435910"/>
-        <entry endPc="268436264" name="menu" stackId="2" startPc="268435910"/>
-        <entry arg="true" endPc="268436348" name="swipeEvent" stackId="1" startPc="268436290"/>
-        <entry arg="true" endPc="268436508" name="keyEvent" stackId="1" startPc="268436377"/>
-        <entry endPc="268436508" name="key" stackId="2" startPc="268436380"/>
-        <entry arg="true" endPc="268436617" name="add" stackId="1" startPc="268436535"/>
-        <entry arg="true" endPc="268436739" name="newPulseLength" stackId="1" startPc="268436705"/>
-        <entry arg="true" endPc="268436912" name="newBpmAdd" stackId="1" startPc="268436878"/>
-        <entry endPc="268437086" name="strength" stackId="1" startPc="268436944"/>
-        <entry endPc="268437086" name="length" stackId="2" startPc="268436944"/>
-        <entry arg="true" endPc="268437340" name="newBeatsPerBar" stackId="1" startPc="268437306"/>
-        <entry arg="true" endPc="268437375" name="newVibeStrength" stackId="1" startPc="268437341"/>
-        <entry endPc="268437573" name="bpmStore" stackId="1" startPc="268437379"/>
-        <entry endPc="268437573" name="vibeStrengthStore" stackId="2" startPc="268437379"/>
-        <entry endPc="268437573" name="pulseLengthStore" stackId="3" startPc="268437379"/>
-        <entry endPc="268437573" name="bpmAddStore" stackId="4" startPc="268437379"/>
-        <entry endPc="268437573" name="beatsPerBarStore" stackId="5" startPc="268437379"/>
-        <entry arg="true" endPc="268439004" name="item" stackId="1" startPc="268437621"/>
-        <entry endPc="268439003" name="itemId" stackId="2" startPc="268437624"/>
-        <entry endPc="268439003" name="ctrl" stackId="3" startPc="268437624"/>
-        <entry endPc="268437799" name="menu" stackId="4" startPc="268437657"/>
-        <entry endPc="268437764" name="i" stackId="5" startPc="268437709"/>
-        <entry endPc="268437976" name="menu" stackId="6" startPc="268437814"/>
-        <entry endPc="268438197" name="menu" stackId="7" startPc="268437991"/>
-        <entry endPc="268438418" name="menu" stackId="8" startPc="268438212"/>
-        <entry endPc="268439003" name="parentId" stackId="9" startPc="268438459"/>
-        <entry endPc="268439003" name="newSubLabel" stackId="10" startPc="268438459"/>
-        <entry endPc="268439003" name="settingsMenu" stackId="11" startPc="268438459"/>
-        <entry endPc="268439000" name="idx" stackId="12" startPc="268438924"/>
-        <entry endPc="268438986" name="parentItem" stackId="13" startPc="268438951"/>
-        <entry arg="true" endPc="268439061" name="dc" stackId="1" startPc="268439026"/>
-        <entry endPc="268439122" name="label" stackId="1" startPc="268439065"/>
-        <entry arg="true" endPc="268439320" name="dc" stackId="1" startPc="268439173"/>
-        <entry endPc="268439319" name="centerX" stackId="2" startPc="268439176"/>
-        <entry endPc="268439319" name="bottomY" stackId="3" startPc="268439176"/>
-        <entry endPc="268439319" name="arrow" stackId="4" startPc="268439176"/>
-        <entry arg="true" endPc="268439472" name="dc" stackId="1" startPc="268439321"/>
-        <entry endPc="268439472" name="rez_cmp_local_text_bpmLabel" stackId="2" startPc="268439332"/>
-        <entry arg="true" endPc="268440063" name="dc" stackId="1" startPc="268439473"/>
-        <entry endPc="268440063" name="rez_cmp_local_var_dc_getWidth" stackId="2" startPc="268439484"/>
-        <entry endPc="268440063" name="rez_cmp_local_text_bpmLabel" stackId="3" startPc="268439484"/>
-        <entry endPc="268440063" name="rez_cmp_local_custom_selectable_11939594661139614796" stackId="4" startPc="268439484"/>
-        <entry endPc="268440063" name="rez_cmp_local_custom_selectable_83741574912206153191" stackId="5" startPc="268439484"/>
+        <entry endPc="268436297" name="ctrl" stackId="1" startPc="268435943"/>
+        <entry endPc="268436297" name="menu" stackId="2" startPc="268435943"/>
+        <entry arg="true" endPc="268436451" name="swipeEvent" stackId="1" startPc="268436323"/>
+        <entry endPc="268436451" name="dir" stackId="2" startPc="268436326"/>
+        <entry endPc="268436446" name="tapView" stackId="3" startPc="268436388"/>
+        <entry arg="true" endPc="268436611" name="keyEvent" stackId="1" startPc="268436480"/>
+        <entry endPc="268436611" name="key" stackId="2" startPc="268436483"/>
+        <entry arg="true" endPc="268436732" name="add" stackId="1" startPc="268436638"/>
+        <entry arg="true" endPc="268436854" name="newPulseLength" stackId="1" startPc="268436820"/>
+        <entry arg="true" endPc="268437027" name="newBpmAdd" stackId="1" startPc="268436993"/>
+        <entry arg="true" endPc="268437099" name="newBpm" stackId="1" startPc="268437042"/>
+        <entry endPc="268437259" name="strength" stackId="1" startPc="268437117"/>
+        <entry endPc="268437259" name="length" stackId="2" startPc="268437117"/>
+        <entry arg="true" endPc="268437513" name="newBeatsPerBar" stackId="1" startPc="268437479"/>
+        <entry arg="true" endPc="268437548" name="newVibeStrength" stackId="1" startPc="268437514"/>
+        <entry endPc="268437746" name="bpmStore" stackId="1" startPc="268437552"/>
+        <entry endPc="268437746" name="vibeStrengthStore" stackId="2" startPc="268437552"/>
+        <entry endPc="268437746" name="pulseLengthStore" stackId="3" startPc="268437552"/>
+        <entry endPc="268437746" name="bpmAddStore" stackId="4" startPc="268437552"/>
+        <entry endPc="268437746" name="beatsPerBarStore" stackId="5" startPc="268437552"/>
+        <entry arg="true" endPc="268437783" name="dc" stackId="1" startPc="268437748"/>
+        <entry endPc="268437974" name="bpmLabel" stackId="1" startPc="268437787"/>
+        <entry endPc="268437856" name="bpmText" stackId="2" startPc="268437808"/>
+        <entry endPc="268437974" name="hintLabel" stackId="3" startPc="268437787"/>
+        <entry endPc="268437971" name="hintText" stackId="4" startPc="268437881"/>
+        <entry endPc="268438277" name="now" stackId="1" startPc="268437979"/>
+        <entry endPc="268438277" name="n" stackId="2" startPc="268437979"/>
+        <entry endPc="268438274" name="span" stackId="3" startPc="268438150"/>
+        <entry endPc="268438274" name="intervals" stackId="4" startPc="268438150"/>
+        <entry endPc="268438274" name="avgIntervalMs" stackId="5" startPc="268438150"/>
+        <entry endPc="268438271" name="bpm" stackId="6" startPc="268438215"/>
+        <entry arg="true" endPc="268438319" name="dc" stackId="1" startPc="268438294"/>
+        <entry arg="true" endPc="268439790" name="item" stackId="1" startPc="268438407"/>
+        <entry endPc="268439789" name="itemId" stackId="2" startPc="268438410"/>
+        <entry endPc="268439789" name="ctrl" stackId="3" startPc="268438410"/>
+        <entry endPc="268438585" name="menu" stackId="4" startPc="268438443"/>
+        <entry endPc="268438550" name="i" stackId="5" startPc="268438495"/>
+        <entry endPc="268438762" name="menu" stackId="6" startPc="268438600"/>
+        <entry endPc="268438983" name="menu" stackId="7" startPc="268438777"/>
+        <entry endPc="268439204" name="menu" stackId="8" startPc="268438998"/>
+        <entry endPc="268439789" name="parentId" stackId="9" startPc="268439245"/>
+        <entry endPc="268439789" name="newSubLabel" stackId="10" startPc="268439245"/>
+        <entry endPc="268439789" name="settingsMenu" stackId="11" startPc="268439245"/>
+        <entry endPc="268439786" name="idx" stackId="12" startPc="268439710"/>
+        <entry endPc="268439772" name="parentItem" stackId="13" startPc="268439737"/>
+        <entry arg="true" endPc="268439847" name="dc" stackId="1" startPc="268439812"/>
+        <entry endPc="268439908" name="label" stackId="1" startPc="268439851"/>
+        <entry arg="true" endPc="268440106" name="dc" stackId="1" startPc="268439959"/>
+        <entry endPc="268440105" name="centerX" stackId="2" startPc="268439962"/>
+        <entry endPc="268440105" name="bottomY" stackId="3" startPc="268439962"/>
+        <entry endPc="268440105" name="arrow" stackId="4" startPc="268439962"/>
+        <entry arg="true" endPc="268440184" name="swipeEvent" stackId="1" startPc="268440138"/>
+        <entry arg="true" endPc="268440208" name="view" stackId="1" startPc="268440185"/>
+        <entry arg="true" endPc="268440235" name="clickEvent" stackId="1" startPc="268440209"/>
+        <entry arg="true" endPc="268440650" name="dc" stackId="1" startPc="268440263"/>
+        <entry endPc="268440650" name="rez_cmp_local_var_dc_getHeight" stackId="2" startPc="268440274"/>
+        <entry endPc="268440650" name="rez_cmp_local_var_dc_getWidth" stackId="3" startPc="268440274"/>
+        <entry endPc="268440650" name="rez_cmp_local_text_tapTempoTitle" stackId="4" startPc="268440274"/>
+        <entry endPc="268440650" name="rez_cmp_local_text_tapTempoBpm" stackId="5" startPc="268440274"/>
+        <entry endPc="268440650" name="rez_cmp_local_text_tapTempoHint" stackId="6" startPc="268440274"/>
+        <entry arg="true" endPc="268440802" name="dc" stackId="1" startPc="268440651"/>
+        <entry endPc="268440802" name="rez_cmp_local_text_bpmLabel" stackId="2" startPc="268440662"/>
+        <entry arg="true" endPc="268441393" name="dc" stackId="1" startPc="268440803"/>
+        <entry endPc="268441393" name="rez_cmp_local_var_dc_getWidth" stackId="2" startPc="268440814"/>
+        <entry endPc="268441393" name="rez_cmp_local_text_bpmLabel" stackId="3" startPc="268440814"/>
+        <entry endPc="268441393" name="rez_cmp_local_custom_selectable_11939594661139614796" stackId="4" startPc="268440814"/>
+        <entry endPc="268441393" name="rez_cmp_local_custom_selectable_83741574912206153191" stackId="5" startPc="268440814"/>
     </localVars>
     <deviceInfo deviceVersion="45fe3cbb0de8ea0a70e12628d2697915f1272301" partNumber="006-B4625-00"/>
     <annotations>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="tapTempoHintStart"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="tapTempoBpmDefault"/>
         <annotationEntry annotation="glance" class="MetronomeApp" module="globals" symbol="onStart"/>
         <annotationEntry annotation="glance" class="MetronomeApp" module="globals" symbol="initialize"/>
         <annotationEntry annotation="glance" class="MetronomeApp" module="globals" symbol="controller"/>
@@ -445,22 +571,25 @@
         <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="prompt"/>
         <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="bpmLabel"/>
         <annotationEntry annotation="glance" class="MetronomeApp" module="globals" symbol="settingsMenu"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="tapTempoTitle"/>
         <annotationEntry annotation="glance" class="MetronomeApp" module="globals" symbol="getGlanceView"/>
         <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="PlusBtn"/>
     </annotations>
     <dataEntryOffsetMappings>
         <dataEntry label="globals" offset="67" parentId="" symbolId="globals" type="module"/>
-        <dataEntry label="globals/MetronomeGlanceView" offset="179" parentId="globals" symbolId="MetronomeGlanceView" type="class"/>
-        <dataEntry label="globals/MetronomeApp" offset="232" parentId="globals" symbolId="MetronomeApp" type="class"/>
-        <dataEntry label="globals/MetronomeDelegate" offset="355" parentId="globals" symbolId="MetronomeDelegate" type="class"/>
-        <dataEntry label="globals/MetronomeAppCommon" offset="462" parentId="globals" symbolId="MetronomeAppCommon" type="module"/>
-        <dataEntry label="globals/MetronomeController" offset="488" parentId="globals" symbolId="MetronomeController" type="class"/>
-        <dataEntry label="globals/Rez" offset="784" parentId="globals" symbolId="Rez" type="module"/>
-        <dataEntry label="globals/MetronomeSettingsMenuDelegate" offset="837" parentId="globals" symbolId="MetronomeSettingsMenuDelegate" type="class"/>
-        <dataEntry label="globals/MetronomeView" offset="908" parentId="globals" symbolId="MetronomeView" type="class"/>
-        <dataEntry label="globals/Rez/Drawables" offset="1006" parentId="Rez" symbolId="Drawables" type="module"/>
-        <dataEntry label="globals/Rez/Layouts" offset="1059" parentId="Rez" symbolId="Layouts" type="module"/>
-        <dataEntry label="globals/Rez/Strings" offset="1103" parentId="Rez" symbolId="Strings" type="module"/>
+        <dataEntry label="globals/MetronomeGlanceView" offset="197" parentId="globals" symbolId="MetronomeGlanceView" type="class"/>
+        <dataEntry label="globals/MetronomeApp" offset="250" parentId="globals" symbolId="MetronomeApp" type="class"/>
+        <dataEntry label="globals/MetronomeDelegate" offset="373" parentId="globals" symbolId="MetronomeDelegate" type="class"/>
+        <dataEntry label="globals/MetronomeAppCommon" offset="480" parentId="globals" symbolId="MetronomeAppCommon" type="module"/>
+        <dataEntry label="globals/MetronomeController" offset="506" parentId="globals" symbolId="MetronomeController" type="class"/>
+        <dataEntry label="globals/Rez" offset="811" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/MetronomeTapTempoView" offset="864" parentId="globals" symbolId="MetronomeTapTempoView" type="class"/>
+        <dataEntry label="globals/MetronomeSettingsMenuDelegate" offset="971" parentId="globals" symbolId="MetronomeSettingsMenuDelegate" type="class"/>
+        <dataEntry label="globals/MetronomeView" offset="1042" parentId="globals" symbolId="MetronomeView" type="class"/>
+        <dataEntry label="globals/MetronomeTapTempoDelegate" offset="1140" parentId="globals" symbolId="MetronomeTapTempoDelegate" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="1229" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Layouts" offset="1282" parentId="Rez" symbolId="Layouts" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="1335" parentId="Rez" symbolId="Strings" type="module"/>
     </dataEntryOffsetMappings>
     <functions>
         <functionEntry accessMode="public" endPc="268435471" name="&lt;init&gt;" parent="MetronomeGlanceView" startPc="268435460">
@@ -511,98 +640,108 @@
         <functionEntry accessMode="public" endPc="268435838" name="&lt;init&gt;" parent="Rez" startPc="268435819">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268435850" name="&lt;init&gt;" parent="MetronomeSettingsMenuDelegate" startPc="268435839">
+        <functionEntry accessMode="public" endPc="268435859" name="&lt;init&gt;" parent="MetronomeTapTempoView" startPc="268435839">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268435862" name="&lt;init&gt;" parent="MetronomeView" startPc="268435851">
+        <functionEntry accessMode="public" endPc="268435871" name="&lt;init&gt;" parent="MetronomeSettingsMenuDelegate" startPc="268435860">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268435881" name="onBack" parent="MetronomeDelegate" startPc="268435863">
+        <functionEntry accessMode="public" endPc="268435883" name="&lt;init&gt;" parent="MetronomeView" startPc="268435872">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268435906" name="onPlusBtn" parent="MetronomeDelegate" startPc="268435882">
+        <functionEntry accessMode="public" endPc="268435895" name="&lt;init&gt;" parent="MetronomeTapTempoDelegate" startPc="268435884">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268436264" name="onMenu" parent="MetronomeDelegate" startPc="268435907">
+        <functionEntry accessMode="public" endPc="268435914" name="onBack" parent="MetronomeDelegate" startPc="268435896">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268436289" name="onMinusBtn" parent="MetronomeDelegate" startPc="268436265">
+        <functionEntry accessMode="public" endPc="268435939" name="onPlusBtn" parent="MetronomeDelegate" startPc="268435915">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268436348" name="onSwipe" parent="MetronomeDelegate" startPc="268436290">
+        <functionEntry accessMode="public" endPc="268436297" name="onMenu" parent="MetronomeDelegate" startPc="268435940">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436322" name="onMinusBtn" parent="MetronomeDelegate" startPc="268436298">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436451" name="onSwipe" parent="MetronomeDelegate" startPc="268436323">
             <param id="swipeEvent"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268436376" name="initialize" parent="MetronomeDelegate" startPc="268436349">
+        <functionEntry accessMode="public" endPc="268436479" name="initialize" parent="MetronomeDelegate" startPc="268436452">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268436508" name="onKey" parent="MetronomeDelegate" startPc="268436377">
+        <functionEntry accessMode="public" endPc="268436611" name="onKey" parent="MetronomeDelegate" startPc="268436480">
             <param id="keyEvent"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268436534" name="saveBpm" parent="MetronomeController" startPc="268436509">
+        <functionEntry accessMode="public" endPc="268436637" name="saveBpm" parent="MetronomeController" startPc="268436612">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268436617" name="updateBpm" parent="MetronomeController" startPc="268436535">
+        <functionEntry accessMode="public" endPc="268436732" name="updateBpm" parent="MetronomeController" startPc="268436638">
             <param id="add"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268436704" name="startBacklightTimer" parent="MetronomeController" startPc="268436618">
+        <functionEntry accessMode="public" endPc="268436819" name="startBacklightTimer" parent="MetronomeController" startPc="268436733">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268436739" name="savePulseLength" parent="MetronomeController" startPc="268436705">
+        <functionEntry accessMode="public" endPc="268436854" name="savePulseLength" parent="MetronomeController" startPc="268436820">
             <param id="newPulseLength"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268436759" name="getVibeStrength" parent="MetronomeController" startPc="268436740">
+        <functionEntry accessMode="public" endPc="268436874" name="getVibeStrength" parent="MetronomeController" startPc="268436855">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268436794" name="stopBacklightTimer" parent="MetronomeController" startPc="268436760">
+        <functionEntry accessMode="public" endPc="268436909" name="stopBacklightTimer" parent="MetronomeController" startPc="268436875">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268436814" name="getBpmAdd" parent="MetronomeController" startPc="268436795">
+        <functionEntry accessMode="public" endPc="268436929" name="getBpmAdd" parent="MetronomeController" startPc="268436910">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268436877" name="resetSettings" parent="MetronomeController" startPc="268436815">
+        <functionEntry accessMode="public" endPc="268436992" name="resetSettings" parent="MetronomeController" startPc="268436930">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268436912" name="saveBpmAdd" parent="MetronomeController" startPc="268436878">
+        <functionEntry accessMode="public" endPc="268437027" name="saveBpmAdd" parent="MetronomeController" startPc="268436993">
             <param id="newBpmAdd"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268436926" name="getBeatsPerBar" parent="MetronomeController" startPc="268436913">
+        <functionEntry accessMode="public" endPc="268437041" name="getBeatsPerBar" parent="MetronomeController" startPc="268437028">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268436940" name="getBpm" parent="MetronomeController" startPc="268436927">
+        <functionEntry accessMode="public" endPc="268437099" name="setBpm" parent="MetronomeController" startPc="268437042">
+            <param id="newBpm"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268437087" name="onBeat" parent="MetronomeController" startPc="268436941">
+        <functionEntry accessMode="public" endPc="268437113" name="getBpm" parent="MetronomeController" startPc="268437100">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268437104" name="turnOffBacklight" parent="MetronomeController" startPc="268437088">
+        <functionEntry accessMode="public" endPc="268437260" name="onBeat" parent="MetronomeController" startPc="268437114">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268437124" name="getPulseLength" parent="MetronomeController" startPc="268437105">
+        <functionEntry accessMode="public" endPc="268437277" name="turnOffBacklight" parent="MetronomeController" startPc="268437261">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268437166" name="stopMetronome" parent="MetronomeController" startPc="268437125">
+        <functionEntry accessMode="public" endPc="268437297" name="getPulseLength" parent="MetronomeController" startPc="268437278">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="private" endPc="268437193" name="&lt;globals/MetronomeController/&lt;&gt;updateInterval&gt;" parent="MetronomeController" startPc="268437167">
+        <functionEntry accessMode="public" endPc="268437339" name="stopMetronome" parent="MetronomeController" startPc="268437298">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268437305" name="startMetronome" parent="MetronomeController" startPc="268437194">
+        <functionEntry accessMode="private" endPc="268437366" name="&lt;globals/MetronomeController/&lt;&gt;updateInterval&gt;" parent="MetronomeController" startPc="268437340">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268437340" name="saveBeatsPerBar" parent="MetronomeController" startPc="268437306">
+        <functionEntry accessMode="public" endPc="268437478" name="startMetronome" parent="MetronomeController" startPc="268437367">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437513" name="saveBeatsPerBar" parent="MetronomeController" startPc="268437479">
             <param id="newBeatsPerBar"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268437375" name="saveVibeStrength" parent="MetronomeController" startPc="268437341">
+        <functionEntry accessMode="public" endPc="268437548" name="saveVibeStrength" parent="MetronomeController" startPc="268437514">
             <param id="newVibeStrength"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268437574" name="initialize" parent="MetronomeController" startPc="268437376">
+        <functionEntry accessMode="public" endPc="268437747" name="initialize" parent="MetronomeController" startPc="268437549">
             <documentation/>
         </functionEntry>
         <functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
@@ -614,41 +753,83 @@
         <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268437592" name="onBack" parent="MetronomeSettingsMenuDelegate" startPc="268437575">
+        <functionEntry accessMode="public" endPc="268437783" name="onLayout" parent="MetronomeTapTempoView" startPc="268437748">
+            <param id="dc"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268437620" name="initialize" parent="MetronomeSettingsMenuDelegate" startPc="268437593">
+        <functionEntry accessMode="private" endPc="268437975" name="&lt;globals/MetronomeTapTempoView/&lt;&gt;updateLabels&gt;" parent="MetronomeTapTempoView" startPc="268437784">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268439004" name="onSelect" parent="MetronomeSettingsMenuDelegate" startPc="268437621">
+        <functionEntry accessMode="public" endPc="268438278" name="recordTap" parent="MetronomeTapTempoView" startPc="268437976">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438293" name="initialize" parent="MetronomeTapTempoView" startPc="268438279">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438319" name="onUpdate" parent="MetronomeTapTempoView" startPc="268438294">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438360" name="applyTempo" parent="MetronomeTapTempoView" startPc="268438320">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438378" name="onBack" parent="MetronomeSettingsMenuDelegate" startPc="268438361">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438406" name="initialize" parent="MetronomeSettingsMenuDelegate" startPc="268438379">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439790" name="onSelect" parent="MetronomeSettingsMenuDelegate" startPc="268438407">
             <param id="item"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268439025" name="onShow" parent="MetronomeView" startPc="268439005">
+        <functionEntry accessMode="public" endPc="268439811" name="onShow" parent="MetronomeView" startPc="268439791">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268439061" name="onLayout" parent="MetronomeView" startPc="268439026">
+        <functionEntry accessMode="public" endPc="268439847" name="onLayout" parent="MetronomeView" startPc="268439812">
             <param id="dc"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="private" endPc="268439123" name="&lt;globals/MetronomeView/&lt;&gt;updateBpmLabel&gt;" parent="MetronomeView" startPc="268439062">
+        <functionEntry accessMode="private" endPc="268439909" name="&lt;globals/MetronomeView/&lt;&gt;updateBpmLabel&gt;" parent="MetronomeView" startPc="268439848">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268439151" name="initialize" parent="MetronomeView" startPc="268439124">
+        <functionEntry accessMode="public" endPc="268439937" name="initialize" parent="MetronomeView" startPc="268439910">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268439172" name="onHide" parent="MetronomeView" startPc="268439152">
+        <functionEntry accessMode="public" endPc="268439958" name="onHide" parent="MetronomeView" startPc="268439938">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268439320" name="onUpdate" parent="MetronomeView" startPc="268439173">
+        <functionEntry accessMode="public" endPc="268440106" name="onUpdate" parent="MetronomeView" startPc="268439959">
             <param id="dc"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268439472" name="Glance" parent="Layouts" startPc="268439321">
+        <functionEntry accessMode="public" endPc="268440137" name="onBack" parent="MetronomeTapTempoDelegate" startPc="268440107">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440184" name="onSwipe" parent="MetronomeTapTempoDelegate" startPc="268440138">
+            <param id="swipeEvent"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440208" name="initialize" parent="MetronomeTapTempoDelegate" startPc="268440185">
+            <param id="view"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440235" name="onTap" parent="MetronomeTapTempoDelegate" startPc="268440209">
+            <param id="clickEvent"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440262" name="onSelect" parent="MetronomeTapTempoDelegate" startPc="268440236">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440650" name="TapTempoLayout" parent="Layouts" startPc="268440263">
             <param id="dc"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268440063" name="MainLayout" parent="Layouts" startPc="268439473">
+        <functionEntry accessMode="public" endPc="268440802" name="Glance" parent="Layouts" startPc="268440651">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441393" name="MainLayout" parent="Layouts" startPc="268440803">
             <param id="dc"/>
             <documentation/>
         </functionEntry>

@@ -13,4 +13,7 @@ module MetronomeAppCommon {
     const defaultBeatsPerBar = 1;
 
     const screenBacklightTimeout = 10000; // ms — interval to re-enforce backlight off
+
+    const minBpm = 30;
+    const maxBpm = 250;
 }

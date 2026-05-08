@@ -2,4 +2,7 @@
     <string id="AppName">Metronome</string>
     <string id="prompt">Metronome App</string>
     <string id="bpmLabel">BPM: 60</string>
+    <string id="tapTempoTitle">Tap Tempo</string>
+    <string id="tapTempoBpmDefault">BPM: --</string>
+    <string id="tapTempoHintStart">Tap to start</string>
 </strings>
