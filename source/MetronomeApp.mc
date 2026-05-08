@@ -5,8 +5,9 @@ import Toybox.WatchUi;
 class MetronomeApp extends Application.AppBase {
 
     var controller;
-    var userStarted = false;
+    var settingsMenu;
 
+    (:glance)
     function initialize() {
         AppBase.initialize();
     }
@@ -33,10 +34,10 @@ class MetronomeApp extends Application.AppBase {
 
     // Return the initial view of your application here
     function getInitialView() as [Views] or [Views, InputDelegates] {
-        userStarted = true;
         return [ new MetronomeView(), new MetronomeDelegate() ];
     }
 
+    (:glance)
     function getGlanceView() {
         return [new MetronomeGlanceView()];
     }

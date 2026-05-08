@@ -1,10 +1,6 @@
-[ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeAppCommon.mc"; @line = 1; @symbol_classdef = [MetronomeAppCommon,1,6,24]; ]
-class MetronomeAppCommon {
+[ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeAppCommon.mc"; @line = 1; @symbol_moduledef = [MetronomeAppCommon,1,7,25]; ]
+module MetronomeAppCommon {
     [ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeAppCommon.mc"; @line = 1; ]
-    <init> {
-    }
-    [ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeAppCommon.mc"; @line = 1; ]
-    static
     <init> {
     }
     [ @file = "C:\Users\myles\Code\ConnectIQ\garmin-metronome\source\MetronomeAppCommon.mc"; @line = 2; @position = 10; @symbol_constdef = [settingsTitle,2,10,23]; ]
