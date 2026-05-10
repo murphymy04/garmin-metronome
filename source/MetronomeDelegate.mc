@@ -1,3 +1,4 @@
+import Toybox.Attention;
 import Toybox.Lang;
 import Toybox.WatchUi;
 
@@ -64,6 +65,9 @@ class MetronomeDelegate extends WatchUi.BehaviorDelegate {
         menu.addItem(new WatchUi.MenuItem(MetronomeAppCommon.bpmAdd, ctrl.getBpmAdd(), :two, null));
         menu.addItem(new WatchUi.MenuItem(MetronomeAppCommon.pulseLength, ctrl.getPulseLength(), :three, null));
         menu.addItem(new WatchUi.MenuItem(MetronomeAppCommon.vibeStrength, ctrl.getVibeStrength(), :four, null));
+        if (Attention has :playTone) {
+            menu.addItem(new WatchUi.MenuItem(MetronomeAppCommon.sound, ctrl.getSoundPreset(), :sound, null));
+        }
         menu.addItem(new WatchUi.MenuItem(MetronomeAppCommon.reset, null, :five, null));
 
         app.settingsMenu = menu;
