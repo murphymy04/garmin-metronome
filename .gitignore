@@ -1,2 +1,4 @@
 builds/
 .claude/
+bin/
+.vscode/
