@@ -76,10 +76,6 @@ class MetronomeController {
             Attention.playTone(isAccent ? Attention.TONE_LOUD_BEEP : Attention.TONE_KEY);
         }
         else if (soundPreset.equals(MetronomeAppCommon.soundWood)) {
-            // Three-segment click: high-frequency attack in the 3 kHz range
-            // (where human hearing is most sensitive, so it reads as louder),
-            // followed by a mid-range body, then a brief lower tail. Higher
-            // pitch on the downbeat for the accent.
             var profile = isAccent
                 ? [new Attention.ToneProfile(3500, 12),
                    new Attention.ToneProfile(2500, 10),
@@ -179,8 +175,6 @@ class MetronomeController {
         Storage.setValue("bpm", bpm);
     }
 
-    // Set BPM to an absolute value, clamping to the supported range.
-    // Caller is responsible for restarting the metronome if it should resume.
     function setBpm(newBpm as Number) as Void {
         if (newBpm < MetronomeAppCommon.minBpm) { newBpm = MetronomeAppCommon.minBpm; }
         if (newBpm > MetronomeAppCommon.maxBpm) { newBpm = MetronomeAppCommon.maxBpm; }

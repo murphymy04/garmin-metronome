@@ -5,8 +5,6 @@ import Toybox.WatchUi;
 
 class MetronomeTapTempoView extends WatchUi.View {
 
-    // Rolling window of recent tap timestamps (ms). Older entries get
-    // discarded once we exceed MAX_TAPS or after a long pause.
     hidden var taps as Array<Number> = [];
     hidden var calculatedBpm as Number? = null;
 
@@ -38,12 +36,10 @@ class MetronomeTapTempoView extends WatchUi.View {
 
         taps.add(now);
 
-        // Cap the window to MAX_TAPS by dropping the oldest entry.
         if (taps.size() > MAX_TAPS) {
             taps = taps.slice(taps.size() - MAX_TAPS, taps.size());
         }
 
-        // Need at least two taps to form an interval.
         if (taps.size() >= 2) {
             var span = taps[taps.size() - 1] - taps[0];
             var intervals = taps.size() - 1;
@@ -57,8 +53,6 @@ class MetronomeTapTempoView extends WatchUi.View {
         }
     }
 
-    // Push the tapped tempo into the controller. No-op if the user
-    // didn't tap enough to compute one.
     function applyTempo() as Void {
         if (calculatedBpm != null) {
             getApp().getController().setBpm(calculatedBpm);
@@ -103,14 +97,12 @@ class MetronomeTapTempoDelegate extends WatchUi.BehaviorDelegate {
         self.view = view;
     }
 
-    // Touch tap anywhere on screen.
     function onTap(clickEvent as ClickEvent) as Boolean {
         view.recordTap();
         WatchUi.requestUpdate();
         return true;
     }
 
-    // SELECT/ENTER button on non-touch devices.
     function onSelect() as Boolean {
         view.recordTap();
         WatchUi.requestUpdate();
