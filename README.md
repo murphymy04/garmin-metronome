@@ -28,6 +28,7 @@ A metronome for modern Garmin watches. Vibrates (and optionally sounds a tone) a
 | `UP` / `DOWN` hardware buttons | Adjust BPM (non-touch devices) |
 | Swipe up | Open Settings |
 | Swipe left | Open Tap Tempo |
+| `START` / `ENTER` button | Open Tap Tempo (non-touch devices) |
 | Swipe right / back | Exit |
 
 #### Tap tempo

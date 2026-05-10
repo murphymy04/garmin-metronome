@@ -28,18 +28,27 @@ class MetronomeView extends WatchUi.View {
         updateBpmLabel();
         View.onUpdate(dc);
         var centerX = dc.getWidth() / 2;
-        var bottomY = dc.getHeight() - 15; 
+        var centerY = dc.getHeight() / 2;
+        var bottomY = dc.getHeight() - 15;
+        var rightX = dc.getWidth() - 15;
 
         dc.setColor(Graphics.COLOR_WHITE, Graphics.COLOR_BLACK);
 
-        // Arrow pointing down
-        var arrow = [
+        // Down-pointing arrow at bottom — indicates the settings menu (swipe up).
+        var downArrow = [
             [centerX - 15, bottomY - 15],
             [centerX + 15, bottomY - 15],
             [centerX,      bottomY]
         ];
+        dc.fillPolygon(downArrow);
 
-        dc.fillPolygon(arrow);
+        // Right-pointing arrow on right edge — indicates the tap tempo screen.
+        var rightArrow = [
+            [rightX - 15, centerY - 15],
+            [rightX - 15, centerY + 15],
+            [rightX,      centerY]
+        ];
+        dc.fillPolygon(rightArrow);
     }
 
     // Called when this View is removed from the screen. Save the

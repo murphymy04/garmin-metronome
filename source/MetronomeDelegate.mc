@@ -31,6 +31,10 @@ class MetronomeDelegate extends WatchUi.BehaviorDelegate {
             app.getController().updateBpm(false);
             WatchUi.requestUpdate();
         }
+        else if (key == WatchUi.KEY_ENTER) {
+            var tapView = new MetronomeTapTempoView();
+            WatchUi.pushView(tapView, new MetronomeTapTempoDelegate(tapView), WatchUi.SLIDE_LEFT);
+        }
         return true;
     }
 
