@@ -41,8 +41,6 @@ class MetronomeController {
             }
         }
 
-        // Discard any preset name that's no longer recognized (e.g. "Lap"/"Beep"
-        // from an earlier version) so we never silently dispatch to nothing.
         if (!soundPreset.equals(MetronomeAppCommon.soundOff)
                 && !soundPreset.equals(MetronomeAppCommon.soundClick)
                 && !soundPreset.equals(MetronomeAppCommon.soundWood)
@@ -73,10 +71,6 @@ class MetronomeController {
         }
     }
 
-    // Dispatch the configured tone preset. Built-in tones are reliable; the
-    // synthesized ToneProfile presets ("Wood"/"Soft") sound nicer where they
-    // work but are silent on some speaker-equipped devices due to a known
-    // SDK bug — users can fall back to a built-in preset if so.
     private function playPresetTone(isAccent as Boolean) as Void {
         if (soundPreset.equals(MetronomeAppCommon.soundClick)) {
             Attention.playTone(isAccent ? Attention.TONE_LOUD_BEEP : Attention.TONE_KEY);

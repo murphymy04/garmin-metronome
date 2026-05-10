@@ -18,7 +18,7 @@ module MetronomeAppCommon {
     const defaultPulseLength = 80; // ms
     const defaultBpmAdd = 1;
     const defaultBeatsPerBar = 1;
-    const defaultSoundPreset = "Off"; // matches soundOff
+    const defaultSoundPreset = "Off";
 
-    const screenBacklightTimeout = 10000; // ms — interval to re-enforce backlight off
+    const screenBacklightTimeout = 10000; // ms
 }
